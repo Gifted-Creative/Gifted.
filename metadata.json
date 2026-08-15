@@ -1,0 +1,6 @@
+{
+  "name": "GIFTED",
+  "description": "A modern, vibrant, full-stack social media platform with real-time messaging, feed, stories, communities, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
