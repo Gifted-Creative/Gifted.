@@ -1,6 +1,6 @@
 {
-  "name": "GIFTED",
-  "description": "A modern, vibrant, full-stack social media platform with real-time messaging, feed, stories, communities, and notifications.",
-  "requestFramePermissions": [],
+  "name": "Gifted Educational Consultants Blog",
+  "description": "A premier educational news, admission updates, JAMB/UTME guides, scholarships, and student consultation blogging platform.",
+  "requestFramePermissions": ["notifications", "camera", "microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

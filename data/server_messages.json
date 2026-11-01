@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "msg-1",
+    "senderId": "admin",
+    "receiverId": "currentUser",
+    "content": "Hello Ola! 👋 Welcome to Gifted Educational Consultants. How may we help you today? We provide verified guidance on university admissions, JAMB/Post-UTME screening, change of course/institution, scholarship processing, and past questions. An educational consultant will personally attend to you shortly.",
+    "status": "read",
+    "isRead": true,
+    "createdAt": "2026-08-24T08:00:00Z"
+  },
+  {
+    "id": "msg-2",
+    "senderId": "currentUser",
+    "receiverId": "admin",
+    "content": "Good day Gifted Consultants! I have a JAMB score of 286 and want to know my chances for UNILORIN Medicine & Surgery aggregate merit list.",
+    "status": "read",
+    "isRead": true,
+    "createdAt": "2026-08-24T08:05:00Z"
+  },
+  {
+    "id": "msg-3",
+    "senderId": "admin",
+    "receiverId": "currentUser",
+    "content": "With a 286 UTME score and 5 A1s in WAEC, your calculated aggregate exceeds the historical 82% merit cutoff for MBBS at UNILORIN! Make sure your O'Level is properly uploaded on JAMB CAPS. Would you also like the verified UNILORIN CBT screening past questions pack?",
+    "status": "read",
+    "isRead": true,
+    "createdAt": "2026-08-24T08:12:00Z"
+  },
+  {
+    "id": "msg-peer-1",
+    "senderId": "stu-3",
+    "receiverId": "currentUser",
+    "content": "Hi Ola! Glad we connected on Gifted Student Connect. How is your UTME revision coming along?",
+    "status": "read",
+    "isRead": true,
+    "createdAt": "2026-08-25T11:00:00Z"
+  },
+  {
+    "id": "msg-peer-2",
+    "senderId": "currentUser",
+    "receiverId": "stu-3",
+    "content": "Hey Ibrahim! Revision is solid, working through past questions on Biology and Chemistry today. Thanks for connecting!",
+    "status": "read",
+    "isRead": true,
+    "createdAt": "2026-08-25T11:15:00Z"
+  },
+  {
+    "id": "msg-peer-3",
+    "senderId": "stu-3",
+    "receiverId": "currentUser",
+    "content": "Awesome! Consistency is everything. Let me know if you need any past question breakdown or cutoff strategy.",
+    "status": "delivered",
+    "isRead": false,
+    "createdAt": "2026-08-25T11:30:00Z"
+  },
+  {
+    "id": "msg-vn-mve39gwx",
+    "senderId": "stu-1792343869924",
+    "receiverId": "stu-1792343870115",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792343870325_9bac7bb0ba1e22efd4625c67192ee1d4",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-18T17:17:50.330Z",
+    "timestamp": "2026-10-18T17:17:50.330Z"
+  },
+  {
+    "id": "msg-vn-mve39uw6",
+    "senderId": "stu-1792343888018",
+    "receiverId": "stu-1792343888200",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792343888431_0451e0515747720372ef3fc5f793d88a",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-18T17:18:08.435Z",
+    "timestamp": "2026-10-18T17:18:08.435Z"
+  },
+  {
+    "id": "msg-vn-mve3km6j",
+    "senderId": "stu-1792344389922",
+    "receiverId": "stu-1792344390121",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792344390304_fcdcf08f41af4ac46f28fc2d716dd446",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-18T17:26:30.308Z",
+    "timestamp": "2026-10-18T17:26:30.308Z"
+  },
+  {
+    "id": "msg-vn-mvgzn33v",
+    "senderId": "stu-1792519185167",
+    "receiverId": "stu-1792519185297",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792519185432_f321bf19a0b6200c9d30e6e1b893e79d",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T17:59:45.435Z",
+    "timestamp": "2026-10-20T17:59:45.435Z"
+  },
+  {
+    "id": "msg-test-1792519264225-a2b",
+    "senderId": "stu-1792519263958",
+    "receiverId": "stu-1792519264090",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:01:04.226Z",
+    "timestamp": "2026-10-20T18:01:04.226Z"
+  },
+  {
+    "id": "msg-test-1792519264229-a2admin",
+    "senderId": "stu-1792519263958",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:01:04.230Z",
+    "timestamp": "2026-10-20T18:01:04.230Z"
+  },
+  {
+    "id": "msg-test-1792519264233-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792519263958",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:01:04.234Z",
+    "timestamp": "2026-10-20T18:01:04.234Z"
+  },
+  {
+    "id": "msg-realtime-1792519264389",
+    "senderId": "stu-1792519263958",
+    "receiverId": "stu-1792519264090",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:01:04.391Z",
+    "timestamp": "2026-10-20T18:01:04.391Z"
+  },
+  {
+    "id": "msg-test-1792519279344-a2b",
+    "senderId": "stu-1792519279044",
+    "receiverId": "stu-1792519279188",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:01:19.346Z",
+    "timestamp": "2026-10-20T18:01:19.346Z"
+  },
+  {
+    "id": "msg-test-1792519279349-a2admin",
+    "senderId": "stu-1792519279044",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:01:19.350Z",
+    "timestamp": "2026-10-20T18:01:19.350Z"
+  },
+  {
+    "id": "msg-test-1792519279352-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792519279044",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:01:19.353Z",
+    "timestamp": "2026-10-20T18:01:19.353Z"
+  },
+  {
+    "id": "msg-realtime-1792519279509",
+    "senderId": "stu-1792519279044",
+    "receiverId": "stu-1792519279188",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:01:19.511Z",
+    "timestamp": "2026-10-20T18:01:19.511Z"
+  },
+  {
+    "id": "msg-vn-mvgzpdbp",
+    "senderId": "stu-1792519291743",
+    "receiverId": "stu-1792519291888",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792519292031_58c99016a99d2d68f61da50e2a8af7d7",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:01:32.035Z",
+    "timestamp": "2026-10-20T18:01:32.035Z"
+  },
+  {
+    "id": "msg-test-1792519293464-a2b",
+    "senderId": "stu-1792519293206",
+    "receiverId": "stu-1792519293334",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:01:33.466Z",
+    "timestamp": "2026-10-20T18:01:33.466Z"
+  },
+  {
+    "id": "msg-test-1792519293469-a2admin",
+    "senderId": "stu-1792519293206",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:01:33.470Z",
+    "timestamp": "2026-10-20T18:01:33.470Z"
+  },
+  {
+    "id": "msg-test-1792519293472-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792519293206",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:01:33.474Z",
+    "timestamp": "2026-10-20T18:01:33.474Z"
+  },
+  {
+    "id": "msg-realtime-1792519293629",
+    "senderId": "stu-1792519293206",
+    "receiverId": "stu-1792519293334",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:01:33.631Z",
+    "timestamp": "2026-10-20T18:01:33.631Z"
+  },
+  {
+    "id": "msg-vn-mvgzrqv2",
+    "senderId": "stu-1792519402584",
+    "receiverId": "stu-1792519402712",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792519402844_0a8d5cc094df19c6cd995541ef65fc59",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:03:22.848Z",
+    "timestamp": "2026-10-20T18:03:22.848Z"
+  },
+  {
+    "id": "msg-test-1792519404263-a2b",
+    "senderId": "stu-1792519404006",
+    "receiverId": "stu-1792519404134",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:03:24.265Z",
+    "timestamp": "2026-10-20T18:03:24.265Z"
+  },
+  {
+    "id": "msg-test-1792519404267-a2admin",
+    "senderId": "stu-1792519404006",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:03:24.268Z",
+    "timestamp": "2026-10-20T18:03:24.268Z"
+  },
+  {
+    "id": "msg-test-1792519404271-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792519404006",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T18:03:24.272Z",
+    "timestamp": "2026-10-20T18:03:24.272Z"
+  },
+  {
+    "id": "msg-realtime-1792519404427",
+    "senderId": "stu-1792519404006",
+    "receiverId": "stu-1792519404134",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T18:03:24.429Z",
+    "timestamp": "2026-10-20T18:03:24.429Z"
+  },
+  {
+    "id": "msg-test-1792535183687-a2b",
+    "senderId": "stu-1792535183426",
+    "receiverId": "stu-1792535183553",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T22:26:23.688Z",
+    "timestamp": "2026-10-20T22:26:23.688Z"
+  },
+  {
+    "id": "msg-test-1792535183691-a2admin",
+    "senderId": "stu-1792535183426",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:26:23.692Z",
+    "timestamp": "2026-10-20T22:26:23.692Z"
+  },
+  {
+    "id": "msg-test-1792535183695-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792535183426",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:26:23.696Z",
+    "timestamp": "2026-10-20T22:26:23.696Z"
+  },
+  {
+    "id": "msg-realtime-1792535183853",
+    "senderId": "stu-1792535183426",
+    "receiverId": "stu-1792535183553",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T22:26:23.855Z",
+    "timestamp": "2026-10-20T22:26:23.855Z"
+  },
+  {
+    "id": "msg-vn-mvh964q6",
+    "senderId": "stu-1792535190268",
+    "receiverId": "stu-1792535190395",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792535190525_fe70d6020e4bc8f1533edef64e84843c",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:26:30.528Z",
+    "timestamp": "2026-10-20T22:26:30.528Z"
+  },
+  {
+    "id": "msg-test-1792535198096-a2b",
+    "senderId": "stu-1792535197837",
+    "receiverId": "stu-1792535197965",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T22:26:38.097Z",
+    "timestamp": "2026-10-20T22:26:38.097Z"
+  },
+  {
+    "id": "msg-test-1792535198100-a2admin",
+    "senderId": "stu-1792535197837",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:26:38.101Z",
+    "timestamp": "2026-10-20T22:26:38.101Z"
+  },
+  {
+    "id": "msg-test-1792535198104-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792535197837",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:26:38.105Z",
+    "timestamp": "2026-10-20T22:26:38.105Z"
+  },
+  {
+    "id": "msg-realtime-1792535198260",
+    "senderId": "stu-1792535197837",
+    "receiverId": "stu-1792535197965",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T22:26:38.262Z",
+    "timestamp": "2026-10-20T22:26:38.262Z"
+  },
+  {
+    "id": "msg-test-1792535378329-a2b",
+    "senderId": "stu-1792535378069",
+    "receiverId": "stu-1792535378198",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T22:29:38.330Z",
+    "timestamp": "2026-10-20T22:29:38.330Z"
+  },
+  {
+    "id": "msg-test-1792535378333-a2admin",
+    "senderId": "stu-1792535378069",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:29:38.336Z",
+    "timestamp": "2026-10-20T22:29:38.336Z"
+  },
+  {
+    "id": "msg-test-1792535378339-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792535378069",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:29:38.340Z",
+    "timestamp": "2026-10-20T22:29:38.340Z"
+  },
+  {
+    "id": "msg-realtime-1792535378496",
+    "senderId": "stu-1792535378069",
+    "receiverId": "stu-1792535378198",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-20T22:29:38.498Z",
+    "timestamp": "2026-10-20T22:29:38.498Z"
+  },
+  {
+    "id": "msg-vn-mvh9aaua",
+    "senderId": "stu-1792535384821",
+    "receiverId": "stu-1792535384952",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792535385084_af30a072a55815dcc866ed3a1a7db959",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-20T22:29:45.088Z",
+    "timestamp": "2026-10-20T22:29:45.088Z"
+  },
+  {
+    "id": "msg-test-1792573835641-a2b",
+    "senderId": "stu-1792573835369",
+    "receiverId": "stu-1792573835510",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-21T09:10:35.645Z",
+    "timestamp": "2026-10-21T09:10:35.645Z"
+  },
+  {
+    "id": "msg-test-1792573835648-a2admin",
+    "senderId": "stu-1792573835369",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-21T09:10:35.649Z",
+    "timestamp": "2026-10-21T09:10:35.649Z"
+  },
+  {
+    "id": "msg-test-1792573835653-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792573835369",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-21T09:10:35.654Z",
+    "timestamp": "2026-10-21T09:10:35.654Z"
+  },
+  {
+    "id": "msg-realtime-1792573835810",
+    "senderId": "stu-1792573835369",
+    "receiverId": "stu-1792573835510",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-21T09:10:35.812Z",
+    "timestamp": "2026-10-21T09:10:35.812Z"
+  },
+  {
+    "id": "msg-vn-mvhw6nbr",
+    "senderId": "stu-1792573845550",
+    "receiverId": "stu-1792573845680",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792573845818_dae3d70a3a0def6882d0674cafbe212e",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-21T09:10:45.822Z",
+    "timestamp": "2026-10-21T09:10:45.822Z"
+  },
+  {
+    "id": "msg-test-1792574092935-a2b",
+    "senderId": "stu-1792574092657",
+    "receiverId": "stu-1792574092806",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-21T09:14:52.937Z",
+    "timestamp": "2026-10-21T09:14:52.937Z"
+  },
+  {
+    "id": "msg-test-1792574092940-a2admin",
+    "senderId": "stu-1792574092657",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-21T09:14:52.942Z",
+    "timestamp": "2026-10-21T09:14:52.942Z"
+  },
+  {
+    "id": "msg-test-1792574092944-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792574092657",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-21T09:14:52.946Z",
+    "timestamp": "2026-10-21T09:14:52.946Z"
+  },
+  {
+    "id": "msg-realtime-1792574093102",
+    "senderId": "stu-1792574092657",
+    "receiverId": "stu-1792574092806",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-21T09:14:53.104Z",
+    "timestamp": "2026-10-21T09:14:53.104Z"
+  },
+  {
+    "id": "msg-vn-mvhwc3mb",
+    "senderId": "stu-1792574099941",
+    "receiverId": "stu-1792574100068",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792574100198_d51ae00f25a8a0fe8853d3e5f2f065b9",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-21T09:15:00.201Z",
+    "timestamp": "2026-10-21T09:15:00.201Z"
+  },
+  {
+    "id": "msg-test-1792847479973-a2b",
+    "senderId": "stu-1792847479625",
+    "receiverId": "stu-1792847479802",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-24T13:11:19.975Z",
+    "timestamp": "2026-10-24T13:11:19.975Z"
+  },
+  {
+    "id": "msg-test-1792847479980-a2admin",
+    "senderId": "stu-1792847479625",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-24T13:11:19.981Z",
+    "timestamp": "2026-10-24T13:11:19.981Z"
+  },
+  {
+    "id": "msg-test-1792847479984-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1792847479625",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-24T13:11:19.985Z",
+    "timestamp": "2026-10-24T13:11:19.985Z"
+  },
+  {
+    "id": "msg-realtime-1792847480142",
+    "senderId": "stu-1792847479625",
+    "receiverId": "stu-1792847479802",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-24T13:11:20.144Z",
+    "timestamp": "2026-10-24T13:11:20.144Z"
+  },
+  {
+    "id": "msg-vn-mvmf3qzo",
+    "senderId": "stu-1792847487784",
+    "receiverId": "stu-1792847487953",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1792847488133_c241a6ea7019f6794ea212ee251563eb",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-24T13:11:28.139Z",
+    "timestamp": "2026-10-24T13:11:28.139Z"
+  },
+  {
+    "id": "msg-tunde-to-admin-1792847671402",
+    "senderId": "stu-1792847671687",
+    "receiverId": "admin",
+    "content": "Hello! Inquiring regarding order GEC-INT-1792847671402. How soon will it be ready?",
+    "text": "Hello! Inquiring regarding order GEC-INT-1792847671402. How soon will it be ready?",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-24T13:14:31.888Z",
+    "timestamp": "2026-10-24T13:14:31.888Z"
+  },
+  {
+    "id": "msg-admin-reply-1792847671402",
+    "senderId": "admin",
+    "receiverId": "stu-1792847671687",
+    "content": "Hello Tunde! Your LGA letter for order GEC-INT-1792847671402 is being processed and will be completed today.",
+    "text": "Hello Tunde! Your LGA letter for order GEC-INT-1792847671402 is being processed and will be completed today.",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-24T13:14:31.899Z",
+    "timestamp": "2026-10-24T13:14:31.899Z"
+  },
+  {
+    "id": "msg-tunde-to-admin-1792847712070",
+    "senderId": "stu-1792847712357",
+    "receiverId": "admin",
+    "content": "Hello! Inquiring regarding order GEC-INT-1792847712070. How soon will it be ready?",
+    "text": "Hello! Inquiring regarding order GEC-INT-1792847712070. How soon will it be ready?",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-10-24T13:15:12.553Z",
+    "timestamp": "2026-10-24T13:15:12.553Z"
+  },
+  {
+    "id": "msg-admin-reply-1792847712070",
+    "senderId": "admin",
+    "receiverId": "stu-1792847712357",
+    "content": "Hello Tunde! Your LGA letter for order GEC-INT-1792847712070 is being processed and will be completed today.",
+    "text": "Hello Tunde! Your LGA letter for order GEC-INT-1792847712070 is being processed and will be completed today.",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-10-24T13:15:12.561Z",
+    "timestamp": "2026-10-24T13:15:12.561Z"
+  },
+  {
+    "id": "msg-test-1793560852770-a2b",
+    "senderId": "stu-1793560852363",
+    "receiverId": "stu-1793560852582",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T19:20:52.772Z",
+    "timestamp": "2026-11-01T19:20:52.772Z"
+  },
+  {
+    "id": "msg-test-1793560852776-a2admin",
+    "senderId": "stu-1793560852363",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:20:52.777Z",
+    "timestamp": "2026-11-01T19:20:52.777Z"
+  },
+  {
+    "id": "msg-test-1793560852783-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1793560852363",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:20:52.785Z",
+    "timestamp": "2026-11-01T19:20:52.785Z"
+  },
+  {
+    "id": "msg-realtime-1793560852943",
+    "senderId": "stu-1793560852363",
+    "receiverId": "stu-1793560852582",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T19:20:52.946Z",
+    "timestamp": "2026-11-01T19:20:52.946Z"
+  },
+  {
+    "id": "msg-vn-mvy7tvlt",
+    "senderId": "stu-1793560864052",
+    "receiverId": "stu-1793560864268",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1793560864494_95616ff94589729f27f4d2d0f29e91ec",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:21:04.499Z",
+    "timestamp": "2026-11-01T19:21:04.499Z"
+  },
+  {
+    "id": "msg-tunde-to-admin-1793560868973",
+    "senderId": "stu-1793560869324",
+    "receiverId": "admin",
+    "content": "Hello! Inquiring regarding order GEC-INT-1793560868973. How soon will it be ready?",
+    "text": "Hello! Inquiring regarding order GEC-INT-1793560868973. How soon will it be ready?",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:21:09.542Z",
+    "timestamp": "2026-11-01T19:21:09.542Z"
+  },
+  {
+    "id": "msg-admin-reply-1793560868973",
+    "senderId": "admin",
+    "receiverId": "stu-1793560869324",
+    "content": "Hello Tunde! Your LGA letter for order GEC-INT-1793560868973 is being processed and will be completed today.",
+    "text": "Hello Tunde! Your LGA letter for order GEC-INT-1793560868973 is being processed and will be completed today.",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T19:21:09.552Z",
+    "timestamp": "2026-11-01T19:21:09.552Z"
+  },
+  {
+    "id": "msg-test-1793562879578-a2b",
+    "senderId": "stu-1793562879179",
+    "receiverId": "stu-1793562879374",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T19:54:39.580Z",
+    "timestamp": "2026-11-01T19:54:39.580Z"
+  },
+  {
+    "id": "msg-test-1793562879584-a2admin",
+    "senderId": "stu-1793562879179",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:54:39.585Z",
+    "timestamp": "2026-11-01T19:54:39.585Z"
+  },
+  {
+    "id": "msg-test-1793562879589-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1793562879179",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:54:39.591Z",
+    "timestamp": "2026-11-01T19:54:39.591Z"
+  },
+  {
+    "id": "msg-realtime-1793562879750",
+    "senderId": "stu-1793562879179",
+    "receiverId": "stu-1793562879374",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T19:54:39.752Z",
+    "timestamp": "2026-11-01T19:54:39.752Z"
+  },
+  {
+    "id": "msg-vn-mvy918rd",
+    "senderId": "stu-1793562887297",
+    "receiverId": "stu-1793562887482",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1793562887675_02ec3a92fea2ecec8eb16540f10eda2d",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:54:47.678Z",
+    "timestamp": "2026-11-01T19:54:47.678Z"
+  },
+  {
+    "id": "msg-tunde-to-admin-1793562889191",
+    "senderId": "stu-1793562889530",
+    "receiverId": "admin",
+    "content": "Hello! Inquiring regarding order GEC-INT-1793562889191. How soon will it be ready?",
+    "text": "Hello! Inquiring regarding order GEC-INT-1793562889191. How soon will it be ready?",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T19:54:49.771Z",
+    "timestamp": "2026-11-01T19:54:49.771Z"
+  },
+  {
+    "id": "msg-admin-reply-1793562889191",
+    "senderId": "admin",
+    "receiverId": "stu-1793562889530",
+    "content": "Hello Tunde! Your LGA letter for order GEC-INT-1793562889191 is being processed and will be completed today.",
+    "text": "Hello Tunde! Your LGA letter for order GEC-INT-1793562889191 is being processed and will be completed today.",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T19:54:49.779Z",
+    "timestamp": "2026-11-01T19:54:49.779Z"
+  },
+  {
+    "id": "msg-test-1793564295827-a2b",
+    "senderId": "stu-1793564295409",
+    "receiverId": "stu-1793564295593",
+    "content": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "text": "Hey Bob, do you have the UNILORIN Post-UTME screening syllabus for 2026?",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T20:18:15.829Z",
+    "timestamp": "2026-11-01T20:18:15.829Z"
+  },
+  {
+    "id": "msg-test-1793564295833-a2admin",
+    "senderId": "stu-1793564295409",
+    "receiverId": "admin",
+    "content": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "text": "Hello Consultant Desk, please verify the cutoff for Medicine at UNILAG.",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T20:18:15.834Z",
+    "timestamp": "2026-11-01T20:18:15.834Z"
+  },
+  {
+    "id": "msg-test-1793564295838-admin2a",
+    "senderId": "admin",
+    "receiverId": "stu-1793564295409",
+    "content": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "text": "Hello Alice, UNILAG aggregate cutoff for Medicine was 80.5 last cycle. Prepare well for the Post-UTME aptitude screening!",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T20:18:15.839Z",
+    "timestamp": "2026-11-01T20:18:15.839Z"
+  },
+  {
+    "id": "msg-realtime-1793564295998",
+    "senderId": "stu-1793564295409",
+    "receiverId": "stu-1793564295593",
+    "content": "Real-time test message for Bob over SSE stream!",
+    "text": "Real-time test message for Bob over SSE stream!",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T20:18:16.000Z",
+    "timestamp": "2026-11-01T20:18:16.000Z"
+  },
+  {
+    "id": "msg-vn-mvy9viei",
+    "senderId": "stu-1793564299456",
+    "receiverId": "stu-1793564299644",
+    "content": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "text": "🎙️ Voice note regarding UNILORIN Post-UTME screening syllabus",
+    "attachments": [
+      {
+        "type": "audio",
+        "url": "/api/voice-notes/vn_1793564299846_b73a61416b65193d72575b5d8f03c661",
+        "name": "Voice Note (45s)",
+        "duration": 45
+      }
+    ],
+    "isVoiceNote": true,
+    "voiceNoteDuration": 45,
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T20:18:19.851Z",
+    "timestamp": "2026-11-01T20:18:19.851Z"
+  },
+  {
+    "id": "msg-tunde-to-admin-1793564301264",
+    "senderId": "stu-1793564301620",
+    "receiverId": "admin",
+    "content": "Hello! Inquiring regarding order GEC-INT-1793564301264. How soon will it be ready?",
+    "text": "Hello! Inquiring regarding order GEC-INT-1793564301264. How soon will it be ready?",
+    "isRead": false,
+    "read": false,
+    "status": "delivered",
+    "createdAt": "2026-11-01T20:18:21.874Z",
+    "timestamp": "2026-11-01T20:18:21.874Z"
+  },
+  {
+    "id": "msg-admin-reply-1793564301264",
+    "senderId": "admin",
+    "receiverId": "stu-1793564301620",
+    "content": "Hello Tunde! Your LGA letter for order GEC-INT-1793564301264 is being processed and will be completed today.",
+    "text": "Hello Tunde! Your LGA letter for order GEC-INT-1793564301264 is being processed and will be completed today.",
+    "isRead": true,
+    "read": true,
+    "status": "read",
+    "createdAt": "2026-11-01T20:18:21.883Z",
+    "timestamp": "2026-11-01T20:18:21.883Z"
+  }
+]

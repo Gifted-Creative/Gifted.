@@ -1,0 +1,58 @@
+import { DirectMessage } from '../types.js';
+
+export const initialMessages: DirectMessage[] = [
+  {
+    id: 'msg-1',
+    senderId: 'admin',
+    receiverId: 'currentUser',
+    content: 'Hello Ola! 👋 Welcome to Gifted Educational Consultants. How may we help you today? We provide verified guidance on university admissions, JAMB/Post-UTME screening, change of course/institution, scholarship processing, and past questions. An educational consultant will personally attend to you shortly.',
+    status: 'read',
+    isRead: true,
+    createdAt: '2026-08-24T08:00:00Z',
+  },
+  {
+    id: 'msg-2',
+    senderId: 'currentUser',
+    receiverId: 'admin',
+    content: 'Good day Gifted Consultants! I have a JAMB score of 286 and want to know my chances for UNILORIN Medicine & Surgery aggregate merit list.',
+    status: 'read',
+    isRead: true,
+    createdAt: '2026-08-24T08:05:00Z',
+  },
+  {
+    id: 'msg-3',
+    senderId: 'admin',
+    receiverId: 'currentUser',
+    content: 'With a 286 UTME score and 5 A1s in WAEC, your calculated aggregate exceeds the historical 82% merit cutoff for MBBS at UNILORIN! Make sure your O\'Level is properly uploaded on JAMB CAPS. Would you also like the verified UNILORIN CBT screening past questions pack?',
+    status: 'read',
+    isRead: true,
+    createdAt: '2026-08-24T08:12:00Z',
+  },
+  {
+    id: 'msg-peer-1',
+    senderId: 'stu-3',
+    receiverId: 'currentUser',
+    content: 'Hi Ola! Glad we connected on Gifted Student Connect. How is your UTME revision coming along?',
+    status: 'read',
+    isRead: true,
+    createdAt: '2026-08-25T11:00:00Z',
+  },
+  {
+    id: 'msg-peer-2',
+    senderId: 'currentUser',
+    receiverId: 'stu-3',
+    content: 'Hey Ibrahim! Revision is solid, working through past questions on Biology and Chemistry today. Thanks for connecting!',
+    status: 'read',
+    isRead: true,
+    createdAt: '2026-08-25T11:15:00Z',
+  },
+  {
+    id: 'msg-peer-3',
+    senderId: 'stu-3',
+    receiverId: 'currentUser',
+    content: 'Awesome! Consistency is everything. Let me know if you need any past question breakdown or cutoff strategy.',
+    status: 'delivered',
+    isRead: false,
+    createdAt: '2026-08-25T11:30:00Z',
+  },
+];

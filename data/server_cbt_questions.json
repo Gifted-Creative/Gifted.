@@ -1,0 +1,2053 @@
+[
+  {
+    "id": "eng-prac-001",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Lexis and Structure - Concord",
+    "questionText": "Neither the class prefect nor the students _______ present at the orientation symposium.",
+    "options": [
+      {
+        "id": "A",
+        "text": "was"
+      },
+      {
+        "id": "B",
+        "text": "were"
+      },
+      {
+        "id": "C",
+        "text": "is"
+      },
+      {
+        "id": "D",
+        "text": "are"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "According to the rule of proximity in subject-verb concord, when subjects are joined by \"neither... nor\", the verb agrees with the closer subject. Since \"the students\" is plural, the plural past verb \"were\" is correct.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Concord",
+      "Proximity Rule",
+      "Grammar"
+    ]
+  },
+  {
+    "id": "eng-prac-002",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Antonyms",
+    "questionText": "Choose the option that is most nearly OPPOSITE in meaning to the underlined word:\n\nThe candidate gave an *evasive* answer during the screening interview.",
+    "options": [
+      {
+        "id": "A",
+        "text": "equivocal"
+      },
+      {
+        "id": "B",
+        "text": "forthright"
+      },
+      {
+        "id": "C",
+        "text": "subtle"
+      },
+      {
+        "id": "D",
+        "text": "cryptic"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "\"Evasive\" means avoiding giving a direct or honest answer. The direct antonym is \"forthright\", meaning frank, candid, and direct.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Antonyms",
+      "Vocabulary",
+      "Lexis"
+    ]
+  },
+  {
+    "id": "eng-prac-003",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Sentence Interpretation",
+    "questionText": "The dean remarked: \"You cannot make an omelette without breaking eggs.\" What does this statement imply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cooking requires careful attention to detail."
+      },
+      {
+        "id": "B",
+        "text": "Achieving significant goals inevitably requires making sacrifices or enduring unpleasant tasks."
+      },
+      {
+        "id": "C",
+        "text": "Mistakes made early in life can rarely be corrected."
+      },
+      {
+        "id": "D",
+        "text": "Academic achievements depend solely on natural intelligence."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The idiomatic proverb \"you cannot make an omelette without breaking eggs\" implies that one cannot accomplish something worthwhile without facing some inevitable unpleasant side effects or personal sacrifices.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Idioms",
+      "Sentence Interpretation"
+    ]
+  },
+  {
+    "id": "eng-prac-004",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Oral English - Stress Pattern",
+    "questionText": "Choose the word that has the correct primary stress pattern on the second syllable.",
+    "options": [
+      {
+        "id": "A",
+        "text": "CANDIDATE"
+      },
+      {
+        "id": "B",
+        "text": "EDUCATE"
+      },
+      {
+        "id": "C",
+        "text": "CONTRIBUTE"
+      },
+      {
+        "id": "D",
+        "text": "ORGANISM"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "In the word \"contribute\", the primary syllable stress falls on the second syllable: con-TRI-bute. Candidate (CAN-di-date), educate (E-du-cate), and organism (OR-gan-ism) all have primary stress on the first syllable.",
+    "difficulty": "hard",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Stress",
+      "Phonetics",
+      "Oral English"
+    ]
+  },
+  {
+    "id": "eng-prac-005",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Reading Comprehension & Critical Analysis",
+    "passage": "Tertiary education across sub-Saharan Africa stands at a transformative crossroad. With over 60 percent of the population under 25 years of age, traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates. Digital learning frameworks and blended curricula, once dismissed as auxiliary interventions, are becoming essential pillars for democratizing access to quality higher education.",
+    "questionText": "According to the passage, why are digital learning frameworks increasingly vital in sub-Saharan Africa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because traditional lecturers have completely transitioned away from physical campuses."
+      },
+      {
+        "id": "B",
+        "text": "Because existing physical institutions lack the capacity to accommodate the massive youth demographic."
+      },
+      {
+        "id": "C",
+        "text": "Because online degrees carry higher international prestige than physical degrees."
+      },
+      {
+        "id": "D",
+        "text": "Because secondary schools no longer teach computer literacy."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The passage explicitly states that with over 60% of the population under 25, \"traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates,\" making digital frameworks essential to democratize access.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Comprehension",
+      "Reading Skills"
+    ]
+  },
+  {
+    "id": "eng-prac-006",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Prepositional Usage",
+    "questionText": "The admissions registrar congratulated the candidate _______ her exemplary performance in the entrance examination.",
+    "options": [
+      {
+        "id": "A",
+        "text": "for"
+      },
+      {
+        "id": "B",
+        "text": "on"
+      },
+      {
+        "id": "C",
+        "text": "about"
+      },
+      {
+        "id": "D",
+        "text": "with"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The verb \"congratulate\" idiomatically collocate with the preposition \"on\" (e.g., congratulate someone ON an achievement/performance).",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Prepositions",
+      "Collocations"
+    ]
+  },
+  {
+    "id": "eng-prac-007",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Synonyms",
+    "questionText": "Select the option closest in meaning to the underlined word:\n\nThe consultant provided a *meticulous* audit of the scholarship credentials.",
+    "options": [
+      {
+        "id": "A",
+        "text": "hasty"
+      },
+      {
+        "id": "B",
+        "text": "painstaking"
+      },
+      {
+        "id": "C",
+        "text": "superficial"
+      },
+      {
+        "id": "D",
+        "text": "perfunctory"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "\"Meticulous\" denotes showing extreme care, precision, and thorough attention to detail. \"Painstaking\" is the closest synonym.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Synonyms",
+      "Vocabulary"
+    ]
+  },
+  {
+    "id": "eng-prac-008",
+    "subjectId": "english",
+    "subjectName": "Use of English",
+    "topic": "Subjunctive Mood",
+    "questionText": "The faculty board insisted that the student _______ the examination committee immediately.",
+    "options": [
+      {
+        "id": "A",
+        "text": "faces"
+      },
+      {
+        "id": "B",
+        "text": "face"
+      },
+      {
+        "id": "C",
+        "text": "faced"
+      },
+      {
+        "id": "D",
+        "text": "would face"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Verbs expressing demand, insistence, or proposal (insist that, recommend that) trigger the present subjunctive mood, which requires the base/bare infinitive form of the verb regardless of the subject (\"that the student face\").",
+    "difficulty": "hard",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Subjunctive",
+      "Grammar"
+    ]
+  },
+  {
+    "id": "mth-prac-001",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Quadratic Equations",
+    "questionText": "If the roots of the quadratic equation 2x² - 7x + 3 = 0 are α and β, calculate the value of α² + β².",
+    "options": [
+      {
+        "id": "A",
+        "text": "37/4"
+      },
+      {
+        "id": "B",
+        "text": "25/4"
+      },
+      {
+        "id": "C",
+        "text": "49/4"
+      },
+      {
+        "id": "D",
+        "text": "13/2"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "For ax² + bx + c = 0, sum of roots α + β = -b/a = 7/2, and product αβ = c/a = 3/2. Using the identity α² + β² = (α + β)² - 2αβ: (7/2)² - 2(3/2) = 49/4 - 3 = 49/4 - 12/4 = 37/4.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Algebra",
+      "Quadratic Equations",
+      "Roots"
+    ]
+  },
+  {
+    "id": "mth-prac-002",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Sequences and Series (AP)",
+    "questionText": "The 3rd term of an Arithmetic Progression (A.P.) is 10 and the 8th term is 25. Determine the 15th term of the progression.",
+    "options": [
+      {
+        "id": "A",
+        "text": "42"
+      },
+      {
+        "id": "B",
+        "text": "46"
+      },
+      {
+        "id": "C",
+        "text": "48"
+      },
+      {
+        "id": "D",
+        "text": "50"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Let first term be a and common difference be d. T3 = a + 2d = 10; T8 = a + 7d = 25. Subtracting equations: 5d = 15 => d = 3. Substituting into T3: a + 2(3) = 10 => a = 4. Therefore, T15 = a + 14d = 4 + 14(3) = 4 + 42 = 46.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "AP",
+      "Sequences",
+      "Arithmetic Progression"
+    ]
+  },
+  {
+    "id": "mth-prac-003",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Logarithms",
+    "questionText": "Evaluate log₂ 32 + log₃ 27 - log₅ 125.",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "log₂ 32 = log₂ 2⁵ = 5; log₃ 27 = log₃ 3³ = 3; log₅ 125 = log₅ 5³ = 3. Expression becomes: 5 + 3 - 3 = 5.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Logarithms",
+      "Algebra"
+    ]
+  },
+  {
+    "id": "mth-prac-004",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Trigonometry",
+    "questionText": "If sin θ = 3/5 and θ is an acute angle, find the exact value of (1 + tan² θ).",
+    "options": [
+      {
+        "id": "A",
+        "text": "25/16"
+      },
+      {
+        "id": "B",
+        "text": "16/25"
+      },
+      {
+        "id": "C",
+        "text": "9/16"
+      },
+      {
+        "id": "D",
+        "text": "25/9"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "From the Pythagorean trigonometric identity, 1 + tan² θ = sec² θ = 1 / cos² θ. If sin θ = 3/5, then cos θ = √(1 - (3/5)²) = 4/5. Thus sec θ = 5/4, and sec² θ = (5/4)² = 25/16.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Trigonometry",
+      "Identities"
+    ]
+  },
+  {
+    "id": "mth-prac-005",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Calculus - Differentiation",
+    "questionText": "Find the derivative of y = (3x² - 2)⁴ with respect to x.",
+    "options": [
+      {
+        "id": "A",
+        "text": "12x(3x² - 2)³"
+      },
+      {
+        "id": "B",
+        "text": "24x(3x² - 2)³"
+      },
+      {
+        "id": "C",
+        "text": "4(6x)(3x² - 2)⁴"
+      },
+      {
+        "id": "D",
+        "text": "6x(3x² - 2)³"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Applying the Chain Rule: let u = 3x² - 2, so y = u⁴. dy/du = 4u³, du/dx = 6x. dy/dx = (dy/du) * (du/dx) = 4(3x² - 2)³ * (6x) = 24x(3x² - 2)³.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Calculus",
+      "Differentiation",
+      "Chain Rule"
+    ]
+  },
+  {
+    "id": "mth-prac-006",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Probability",
+    "questionText": "A box contains 5 red balls, 4 blue balls, and 3 green balls. If two balls are drawn at random without replacement, what is the probability that both balls are red?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5/33"
+      },
+      {
+        "id": "B",
+        "text": "25/144"
+      },
+      {
+        "id": "C",
+        "text": "5/12"
+      },
+      {
+        "id": "D",
+        "text": "1/6"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Total balls = 5 + 4 + 3 = 12. P(1st Red) = 5/12. After drawing 1 red ball, 4 red balls and 11 total balls remain. P(2nd Red | 1st Red) = 4/11. P(Both Red) = (5/12) * (4/11) = 20/132 = 5/33.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Probability",
+      "Combinatorics"
+    ]
+  },
+  {
+    "id": "mth-prac-007",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Coordinate Geometry",
+    "questionText": "Find the equation of a line that passes through the point (2, -3) and is perpendicular to the line 2x - 4y + 5 = 0.",
+    "options": [
+      {
+        "id": "A",
+        "text": "y = -2x + 1"
+      },
+      {
+        "id": "B",
+        "text": "y = 2x - 7"
+      },
+      {
+        "id": "C",
+        "text": "2y = -x - 4"
+      },
+      {
+        "id": "D",
+        "text": "y = -(1/2)x - 2"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Rewrite 2x - 4y + 5 = 0 in slope-intercept form: 4y = 2x + 5 => y = (1/2)x + 5/4. Slope m1 = 1/2. The slope m2 of a perpendicular line satisfies m1 * m2 = -1 => m2 = -2. Using point-slope form with (2, -3): y - (-3) = -2(x - 2) => y + 3 = -2x + 4 => y = -2x + 1.",
+    "difficulty": "hard",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Coordinate Geometry",
+      "Linear Equations"
+    ]
+  },
+  {
+    "id": "mth-prac-008",
+    "subjectId": "mathematics",
+    "subjectName": "Mathematics",
+    "topic": "Matrices & Determinants",
+    "questionText": "Calculate the determinant of the 2x2 matrix: [[4, -3], [2, 5]].",
+    "options": [
+      {
+        "id": "A",
+        "text": "14"
+      },
+      {
+        "id": "B",
+        "text": "26"
+      },
+      {
+        "id": "C",
+        "text": "-14"
+      },
+      {
+        "id": "D",
+        "text": "22"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "For a matrix [[a, b], [c, d]], determinant det = (a * d) - (b * c). Here det = (4 * 5) - (-3 * 2) = 20 - (-6) = 20 + 6 = 26.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Matrices",
+      "Determinant"
+    ]
+  },
+  {
+    "id": "phy-prac-001",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Kinematics and Motion",
+    "questionText": "A car accelerates uniformly from rest at a rate of 2.5 m/s² for 8 seconds. What total distance does it cover during this period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 m"
+      },
+      {
+        "id": "B",
+        "text": "80 m"
+      },
+      {
+        "id": "C",
+        "text": "100 m"
+      },
+      {
+        "id": "D",
+        "text": "160 m"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Using the kinematic equation s = ut + (1/2)at² where initial velocity u = 0, a = 2.5 m/s², and t = 8 s: s = 0 + (1/2)(2.5)(8)² = 0.5 * 2.5 * 64 = 80 meters.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Mechanics",
+      "Kinematics",
+      "Acceleration"
+    ]
+  },
+  {
+    "id": "phy-prac-002",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Work, Energy and Power",
+    "questionText": "An electric pump lifts 1,200 kg of water through a vertical height of 10 meters in 2 minutes. Assuming g = 10 m/s², calculate the useful power output of the pump.",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,000 W"
+      },
+      {
+        "id": "B",
+        "text": "6,000 W"
+      },
+      {
+        "id": "C",
+        "text": "12,000 W"
+      },
+      {
+        "id": "D",
+        "text": "600 W"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Work done W = mgh = 1200 * 10 * 10 = 120,000 Joules. Time t = 2 minutes = 120 seconds. Power P = W / t = 120,000 J / 120 s = 1,000 Watts.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Work",
+      "Power",
+      "Mechanics"
+    ]
+  },
+  {
+    "id": "phy-prac-003",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Waves and Optics - Refraction",
+    "questionText": "The refractive index of crown glass is 1.50. If the speed of light in vacuum is 3.0 x 10⁸ m/s, what is the speed of light inside the glass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.5 x 10⁸ m/s"
+      },
+      {
+        "id": "B",
+        "text": "2.0 x 10⁸ m/s"
+      },
+      {
+        "id": "C",
+        "text": "2.5 x 10⁸ m/s"
+      },
+      {
+        "id": "D",
+        "text": "4.5 x 10⁸ m/s"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Refractive index n = c / v, where c is speed of light in vacuum and v is speed in medium. Thus v = c / n = (3.0 x 10⁸ m/s) / 1.50 = 2.0 x 10⁸ m/s.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Optics",
+      "Refraction",
+      "Speed of Light"
+    ]
+  },
+  {
+    "id": "phy-prac-004",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Current Electricity - Resistors in Circuit",
+    "questionText": "Two resistors of 6 Ω and 12 Ω are connected in parallel, and this parallel combination is connected in series with a 4 Ω resistor. What is the equivalent resistance of the entire circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 Ω"
+      },
+      {
+        "id": "B",
+        "text": "10 Ω"
+      },
+      {
+        "id": "C",
+        "text": "14 Ω"
+      },
+      {
+        "id": "D",
+        "text": "22 Ω"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "For the parallel combination: 1/Rp = 1/6 + 1/12 = (2 + 1)/12 = 3/12 = 1/4 => Rp = 4 Ω. The total equivalent resistance R_total = Rp + R_series = 4 Ω + 4 Ω = 8 Ω.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Electricity",
+      "Circuits",
+      "Resistance"
+    ]
+  },
+  {
+    "id": "phy-prac-005",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Thermal Physics - Heat Capacity",
+    "questionText": "A metal block of mass 0.5 kg at 100 °C is dropped into 0.2 kg of water at 20 °C. If the final steady temperature of the mixture is 30 °C, determine the specific heat capacity of the metal. (Take specific heat capacity of water = 4200 J/(kg·K), assume no heat lost to surroundings).",
+    "options": [
+      {
+        "id": "A",
+        "text": "240 J/(kg·K)"
+      },
+      {
+        "id": "B",
+        "text": "360 J/(kg·K)"
+      },
+      {
+        "id": "C",
+        "text": "480 J/(kg·K)"
+      },
+      {
+        "id": "D",
+        "text": "560 J/(kg·K)"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Heat lost by metal = Heat gained by water. m_m * c_m * (100 - 30) = m_w * c_w * (30 - 20) => 0.5 * c_m * 70 = 0.2 * 4200 * 10 => 35 * c_m = 8400 => c_m = 8400 / 35 = 240 J/(kg·K).",
+    "difficulty": "hard",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Thermodynamics",
+      "Calorimetry"
+    ]
+  },
+  {
+    "id": "phy-prac-006",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Modern Physics - Photoelectric Effect",
+    "questionText": "In a photoelectric experiment, what happens to the maximum kinetic energy of the emitted photoelectrons if the intensity of the incident light is doubled while keeping its frequency constant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is doubled."
+      },
+      {
+        "id": "B",
+        "text": "It remains unchanged."
+      },
+      {
+        "id": "C",
+        "text": "It is quadrupled."
+      },
+      {
+        "id": "D",
+        "text": "It decreases by half."
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "According to Einstein’s photoelectric equation KE_max = hf - W. The maximum kinetic energy depends strictly on the photon frequency f and work function W, NOT on light intensity. Doubling intensity increases the rate/number of emitted electrons, but their maximum kinetic energy remains unchanged.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Modern Physics",
+      "Photoelectric Effect",
+      "Quantum"
+    ]
+  },
+  {
+    "id": "phy-prac-007",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Gravitation & Planetary Motion",
+    "questionText": "If the distance between two spherical masses is reduced to half its original value, the gravitational force of attraction between them will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "double"
+      },
+      {
+        "id": "B",
+        "text": "quadruple"
+      },
+      {
+        "id": "C",
+        "text": "reduce to one-fourth"
+      },
+      {
+        "id": "D",
+        "text": "remain unchanged"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Newton’s law of universal gravitation states F = G(m1*m2)/r². When distance r becomes r/2, F’ = G(m1*m2)/(r/2)² = 4 * [G(m1*m2)/r²] = 4F. The force quadruples.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Gravitation",
+      "Forces"
+    ]
+  },
+  {
+    "id": "phy-prac-008",
+    "subjectId": "physics",
+    "subjectName": "Physics",
+    "topic": "Electromagnetic Induction",
+    "questionText": "Which law of electromagnetism establishes that the direction of an induced electromotive force (EMF) always opposes the change in magnetic flux producing it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Faraday's Law"
+      },
+      {
+        "id": "B",
+        "text": "Lenz's Law"
+      },
+      {
+        "id": "C",
+        "text": "Ampere's Law"
+      },
+      {
+        "id": "D",
+        "text": "Coulomb's Law"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Lenz's law states that an induced electric current flows in a direction such that the current opposes the change in magnetic field that produces it (a manifestation of conservation of energy).",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Electromagnetism",
+      "Lenz's Law"
+    ]
+  },
+  {
+    "id": "chm-prac-001",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Atomic Structure & Electronic Configuration",
+    "questionText": "What is the ground-state electronic configuration of an atom of Chromium (Cr, atomic number 24)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴"
+      },
+      {
+        "id": "B",
+        "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵"
+      },
+      {
+        "id": "C",
+        "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶"
+      },
+      {
+        "id": "D",
+        "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁴"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Chromium is an exception to the Aufbau principle because a half-filled 3d subshell (3d⁵) provides extra quantum mechanical exchange stability. Hence, one 4s electron is promoted to 3d: [Ar] 4s¹ 3d⁵.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Atomic Structure",
+      "Electronic Configuration"
+    ]
+  },
+  {
+    "id": "chm-prac-002",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Stoichiometry & Mole Concept",
+    "questionText": "Calculate the volume of carbon dioxide gas evolved at standard temperature and pressure (s.t.p.) when 10.0 g of pure calcium carbonate (CaCO₃) is completely decomposed by heat. (Molar mass of CaCO₃ = 100 g/mol; molar volume of gas at s.t.p. = 22.4 dm³).",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.12 dm³"
+      },
+      {
+        "id": "B",
+        "text": "2.24 dm³"
+      },
+      {
+        "id": "C",
+        "text": "4.48 dm³"
+      },
+      {
+        "id": "D",
+        "text": "22.4 dm³"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Decomposition reaction: CaCO₃(s) -> CaO(s) + CO₂(g). Moles of CaCO₃ = 10.0 g / 100 g/mol = 0.10 mol. Since the mole ratio is 1:1, moles of CO₂ = 0.10 mol. Volume at s.t.p. = 0.10 mol * 22.4 dm³/mol = 2.24 dm³.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Stoichiometry",
+      "Gas Laws",
+      "Mole Concept"
+    ]
+  },
+  {
+    "id": "chm-prac-003",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Periodic Table Trends",
+    "questionText": "Which of the following elements has the highest first ionization energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sodium (Na)"
+      },
+      {
+        "id": "B",
+        "text": "Magnesium (Mg)"
+      },
+      {
+        "id": "C",
+        "text": "Aluminum (Al)"
+      },
+      {
+        "id": "D",
+        "text": "Chlorine (Cl)"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "First ionization energy generally increases across a period from left to right due to increasing effective nuclear charge and smaller atomic radius. Among Period 3 elements listed, Chlorine (Cl, Group 17) has the highest nuclear attraction for its valence electrons, thus the highest ionization energy.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Periodic Table",
+      "Ionization Energy"
+    ]
+  },
+  {
+    "id": "chm-prac-004",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Chemical Equilibrium - Le Chatelier",
+    "questionText": "For the exothermic synthesis of ammonia: N₂(g) + 3H₂(g) <=> 2NH₃(g) (ΔH < 0), which combination of conditions will shift the equilibrium position to the right (increasing yield)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High temperature and low pressure"
+      },
+      {
+        "id": "B",
+        "text": "Low temperature and high pressure"
+      },
+      {
+        "id": "C",
+        "text": "High temperature and high pressure"
+      },
+      {
+        "id": "D",
+        "text": "Low temperature and low pressure"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "By Le Chatelier’s principle: 1) Because the forward reaction is exothermic (ΔH < 0), lowering temperature favors the exothermic direction to produce heat. 2) 4 moles of gas reactants produce 2 moles of gas product; increasing pressure shifts equilibrium toward fewer gas moles (the right). Thus, low temperature and high pressure maximize yield.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Equilibrium",
+      "Haber Process",
+      "Le Chatelier"
+    ]
+  },
+  {
+    "id": "chm-prac-005",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Acids, Bases and pH",
+    "questionText": "What is the pH of a 0.005 mol/dm³ solution of sulfuric acid (H₂SO₄), assuming complete dissociation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.0"
+      },
+      {
+        "id": "B",
+        "text": "2.0"
+      },
+      {
+        "id": "C",
+        "text": "2.3"
+      },
+      {
+        "id": "D",
+        "text": "3.0"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "H₂SO₄ is a diprotic acid that dissociates completely: H₂SO₄ -> 2H⁺ + SO₄²⁻. [H⁺] = 2 * 0.005 mol/dm³ = 0.01 mol/dm³ = 10⁻² mol/dm³. pH = -log₁₀[H⁺] = -log₁₀(10⁻²) = 2.0.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Acids and Bases",
+      "pH calculation"
+    ]
+  },
+  {
+    "id": "chm-prac-006",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Organic Chemistry - Hydrocarbons",
+    "questionText": "Which of the following organic reagents can be used to distinguish an alkyne with a terminal triple bond (like ethyne) from an alkene (like ethene)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bromine water in CCl₄"
+      },
+      {
+        "id": "B",
+        "text": "Acidified KMnO₄ solution"
+      },
+      {
+        "id": "C",
+        "text": "Ammoniacal silver nitrate solution (Tollens’ reagent)"
+      },
+      {
+        "id": "D",
+        "text": "Concentrated tetraoxosulphate(VI) acid"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Terminal alkynes have weakly acidic terminal hydrogen atoms that react with ammoniacal silver nitrate (Tollens’ reagent) to yield a white precipitate of silver acetylide/dicarbide. Alkenes do not form this precipitate.",
+    "difficulty": "hard",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Organic Chemistry",
+      "Alkynes",
+      "Tollens Reagent"
+    ]
+  },
+  {
+    "id": "chm-prac-007",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Redox Reactions & Oxidation Numbers",
+    "questionText": "Determine the oxidation state of Manganese in the permanganate ion, MnO₄⁻.",
+    "options": [
+      {
+        "id": "A",
+        "text": "+4"
+      },
+      {
+        "id": "B",
+        "text": "+6"
+      },
+      {
+        "id": "C",
+        "text": "+7"
+      },
+      {
+        "id": "D",
+        "text": "+2"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Oxygen has an oxidation number of -2. The sum of oxidation states in the polyatomic ion equals its overall charge: Mn + 4(-2) = -1 => Mn - 8 = -1 => Mn = +7.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Redox",
+      "Oxidation State"
+    ]
+  },
+  {
+    "id": "chm-prac-008",
+    "subjectId": "chemistry",
+    "subjectName": "Chemistry",
+    "topic": "Electrochemistry - Faraday’s Laws",
+    "questionText": "How many Faradays of electricity are required to deposit 1.0 mole of copper metal from a solution of copper(II) tetraoxosulphate(VI), CuSO₄?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.5 F"
+      },
+      {
+        "id": "B",
+        "text": "1.0 F"
+      },
+      {
+        "id": "C",
+        "text": "2.0 F"
+      },
+      {
+        "id": "D",
+        "text": "4.0 F"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The reduction half-equation is: Cu²⁺(aq) + 2e⁻ -> Cu(s). Each mole of Cu²⁺ requires 2 moles of electrons. Since 1 mole of electrons equals 1 Faraday (F), depositing 1 mole of Cu requires exactly 2 Faradays.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Electrochemistry",
+      "Faraday's Laws"
+    ]
+  },
+  {
+    "id": "bio-prac-001",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Cell Biology & Organelles",
+    "questionText": "Which cellular organelle is responsible for synthesizing ATP through oxidative phosphorylation in aerobic eukaryotic cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ribosome"
+      },
+      {
+        "id": "B",
+        "text": "Mitochondrion"
+      },
+      {
+        "id": "C",
+        "text": "Golgi apparatus"
+      },
+      {
+        "id": "D",
+        "text": "Endoplasmic reticulum"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Mitochondria are the \"powerhouses of the cell\", containing the electron transport chain and ATP synthase enzymes required for cellular respiration and ATP generation.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Cell Biology",
+      "Organelles",
+      "Mitochondria"
+    ]
+  },
+  {
+    "id": "bio-prac-002",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Genetics & Mendelian Inheritance",
+    "questionText": "When two heterozygous tall pea plants (Tt) are crossed, what is the expected phenotypic ratio of tall to dwarf offspring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 : 1"
+      },
+      {
+        "id": "B",
+        "text": "3 : 1"
+      },
+      {
+        "id": "C",
+        "text": "1 : 2 : 1"
+      },
+      {
+        "id": "D",
+        "text": "4 : 0"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Crossing Tt x Tt yields genotypes 1 TT : 2 Tt : 1 tt. Because T is dominant over t, both TT and Tt appear tall (3 parts tall), while tt appears dwarf (1 part dwarf). The phenotypic ratio is 3:1.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Genetics",
+      "Mendel",
+      "Phenotype"
+    ]
+  },
+  {
+    "id": "bio-prac-003",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Human Physiology - Circulatory System",
+    "questionText": "Which chamber of the human heart has the thickest muscular wall, and for what physiological reason?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Right atrium, to receive deoxygenated blood from the vena cava"
+      },
+      {
+        "id": "B",
+        "text": "Right ventricle, to pump blood through the pulmonary circuit"
+      },
+      {
+        "id": "C",
+        "text": "Left atrium, to receive oxygenated blood from the pulmonary veins"
+      },
+      {
+        "id": "D",
+        "text": "Left ventricle, to generate high hydrostatic pressure to pump blood to systemic circulation"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The left ventricle has the thickest myocardium because it must generate sufficient contractile force to overcome high systemic vascular resistance and pump oxygenated blood throughout the entire body via the aorta.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Physiology",
+      "Circulatory System",
+      "Heart"
+    ]
+  },
+  {
+    "id": "bio-prac-004",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Plant Physiology - Transport Systems",
+    "questionText": "In vascular plants, transport of dissolved sucrose and organic amino acids from photosynthetic leaves to sink tissues is carried out through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xylem vessels"
+      },
+      {
+        "id": "B",
+        "text": "Phloem sieve tube elements"
+      },
+      {
+        "id": "C",
+        "text": "Tracheids"
+      },
+      {
+        "id": "D",
+        "text": "Cortex parenchyma"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Phloem tissue (specifically sieve tube elements and companion cells) is specialized for translocation of organic photoassimilates such as sucrose from sources to sinks. Xylem conducts water and mineral salts.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Botany",
+      "Translocation",
+      "Phloem"
+    ]
+  },
+  {
+    "id": "bio-prac-005",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Ecology & Symbiosis",
+    "questionText": "The biological relationship between nitrogen-fixing Rhizobium bacteria inhabiting the root nodules of leguminous plants is an example of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Commensalism"
+      },
+      {
+        "id": "B",
+        "text": "Mutualism"
+      },
+      {
+        "id": "C",
+        "text": "Parasitism"
+      },
+      {
+        "id": "D",
+        "text": "Amensalism"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "This relationship is mutualism (+/+) because both organisms benefit: the plant receives fixed atmospheric nitrogen in the form of ammonium/nitrate, while the bacteria obtain carbohydrates and shelter from the host plant.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Ecology",
+      "Symbiosis",
+      "Nitrogen Cycle"
+    ]
+  },
+  {
+    "id": "bio-prac-006",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Human Nutrition & Enzymes",
+    "questionText": "Which enzyme is secreted in an inactive zymogen form by the stomach mucosa to prevent auto-digestion of gastric epithelial tissues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ptyalin"
+      },
+      {
+        "id": "B",
+        "text": "Pepsinogen"
+      },
+      {
+        "id": "C",
+        "text": "Trypsin"
+      },
+      {
+        "id": "D",
+        "text": "Pancreatic lipase"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Chief cells in the gastric glands secrete pepsinogen, an inactive proenzyme. Hydrochloric acid (HCl) produced by parietal cells cleaves pepsinogen into active pepsin in the gastric lumen, preventing digestion of stomach lining proteins.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Digestion",
+      "Enzymes",
+      "Physiology"
+    ]
+  },
+  {
+    "id": "bio-prac-007",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Excretion & Osmoregulation",
+    "questionText": "In the mammalian nephron, where does selective reabsorption of glucose and amino acids predominantly occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bowman’s capsule"
+      },
+      {
+        "id": "B",
+        "text": "Proximal convoluted tubule"
+      },
+      {
+        "id": "C",
+        "text": "Loop of Henle"
+      },
+      {
+        "id": "D",
+        "text": "Collecting duct"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The proximal convoluted tubule (PCT) has microvilli brush borders and abundant mitochondria, facilitating active secondary co-transport that reabsorbs 100% of filtered glucose and amino acids under normal physiological conditions.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Excretion",
+      "Nephron",
+      "Kidney"
+    ]
+  },
+  {
+    "id": "bio-prac-008",
+    "subjectId": "biology",
+    "subjectName": "Biology",
+    "topic": "Hormonal Coordination",
+    "questionText": "A patient presents with persistent hyperglycemia, glucosuria, and frequent thirst. Hyposecretion of which hormone is most likely responsible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thyroxine"
+      },
+      {
+        "id": "B",
+        "text": "Glucagon"
+      },
+      {
+        "id": "C",
+        "text": "Insulin"
+      },
+      {
+        "id": "D",
+        "text": "Adrenaline"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Insulin is secreted by beta cells of the pancreatic Islets of Langerhans to promote cellular glucose uptake and glycogen storage. Inadequate secretion of insulin leads to diabetes mellitus, characterized by hyperglycemia and glucose excretion in urine.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Endocrinology",
+      "Hormones",
+      "Insulin"
+    ]
+  },
+  {
+    "id": "eco-prac-001",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "Basic Concepts - Opportunity Cost",
+    "questionText": "In economic analysis, the concept of \"opportunity cost\" refers strictly to the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "monetary price paid for goods in the marketplace"
+      },
+      {
+        "id": "B",
+        "text": "value of the next best alternative foregone when a choice is made"
+      },
+      {
+        "id": "C",
+        "text": "total variable expenditure incurred during manufacturing"
+      },
+      {
+        "id": "D",
+        "text": "cost of government subsidies allocated to private corporations"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Opportunity cost is the real cost of an action expressed in terms of the value of the forgone next best alternative. It stems directly from the fundamental economic problem of scarcity and choice.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Microeconomics",
+      "Opportunity Cost",
+      "Scarcity"
+    ]
+  },
+  {
+    "id": "eco-prac-002",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "Price Elasticity of Demand",
+    "questionText": "When the price of a good increases by 10% and the quantity demanded decreases by 25%, the price elasticity of demand (in absolute terms) is classified as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.40 and inelastic"
+      },
+      {
+        "id": "B",
+        "text": "2.50 and price elastic"
+      },
+      {
+        "id": "C",
+        "text": "1.00 and unitary elastic"
+      },
+      {
+        "id": "D",
+        "text": "2.50 and perfectly inelastic"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Price elasticity of demand (PED) = (% change in quantity demanded) / (% change in price) = |-25% / 10%| = 2.50. Because PED > 1, demand is price elastic.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Elasticity",
+      "Demand",
+      "Microeconomics"
+    ]
+  },
+  {
+    "id": "eco-prac-003",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "Market Structures",
+    "questionText": "Which market structure features many sellers producing differentiated products with low barriers to entry and non-price competition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perfect competition"
+      },
+      {
+        "id": "B",
+        "text": "Monopolistic competition"
+      },
+      {
+        "id": "C",
+        "text": "Monopoly"
+      },
+      {
+        "id": "D",
+        "text": "Duopoly"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Monopolistic competition combines elements of competitive markets with product differentiation (branding, packaging, styling), allowing firms slight market pricing power despite low barriers to entry.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Market Structures",
+      "Monopolistic Competition"
+    ]
+  },
+  {
+    "id": "eco-prac-004",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "National Income Accounting",
+    "questionText": "In macroeconomics, Gross Domestic Product (GDP) differs from Gross National Product (GNP) because GNP includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "indirect business taxes"
+      },
+      {
+        "id": "B",
+        "text": "net factor income earned abroad by domestic citizens"
+      },
+      {
+        "id": "C",
+        "text": "capital depreciation allowances"
+      },
+      {
+        "id": "D",
+        "text": "domestic transfer payments"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "GNP measures output produced by the nationals/citizens of a country regardless of geographic location. GNP = GDP + Net Factor Income from Abroad (NFIA).",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Macroeconomics",
+      "National Income",
+      "GDP"
+    ]
+  },
+  {
+    "id": "eco-prac-005",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "Money and Banking - Central Bank Tools",
+    "questionText": "When a central bank increases the cash reserve ratio (CRR) of commercial banks, the primary macroeconomic objective is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "stimulate private sector borrowing"
+      },
+      {
+        "id": "B",
+        "text": "contract the money supply to combat inflationary pressure"
+      },
+      {
+        "id": "C",
+        "text": "depreciate the domestic exchange rate"
+      },
+      {
+        "id": "D",
+        "text": "reduce treasury bill yields"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Increasing the Cash Reserve Ratio forces commercial banks to hold more vault liquidity with the central bank, which reduces their credit-creation multiplier and curtails aggregate money supply to rein in inflation.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Monetary Policy",
+      "Banking",
+      "Inflation"
+    ]
+  },
+  {
+    "id": "eco-prac-006",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "Public Finance & Taxation",
+    "questionText": "A tax system where higher income earners pay a larger percentage of their income in taxes compared to lower income earners is termed:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regressive tax"
+      },
+      {
+        "id": "B",
+        "text": "Proportional tax"
+      },
+      {
+        "id": "C",
+        "text": "Progressive tax"
+      },
+      {
+        "id": "D",
+        "text": "Ad valorem excise duty"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "A progressive tax imposes a higher effective tax rate as income increases (e.g., Pay-As-You-Earn income brackets), promoting redistributive equity.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Public Finance",
+      "Taxation"
+    ]
+  },
+  {
+    "id": "eco-prac-007",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "Theory of Production - Diminishing Returns",
+    "questionText": "The Law of Diminishing Marginal Returns begins to operate in a firm’s production function when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "total physical product becomes negative"
+      },
+      {
+        "id": "B",
+        "text": "marginal physical product starts decreasing"
+      },
+      {
+        "id": "C",
+        "text": "average fixed cost reaches zero"
+      },
+      {
+        "id": "D",
+        "text": "variable costs exceed total revenue"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The law states that as successive units of a variable factor are added to fixed factors, a point is reached beyond which the additional output produced (marginal product) begins to decline.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Production",
+      "Diminishing Returns"
+    ]
+  },
+  {
+    "id": "eco-prac-008",
+    "subjectId": "economics",
+    "subjectName": "Economics",
+    "topic": "International Trade - Comparative Advantage",
+    "questionText": "David Ricardo’s classical theory of comparative advantage demonstrates that two countries can gain mutually from trade if each specializes in producing goods for which it has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the lowest absolute labor input"
+      },
+      {
+        "id": "B",
+        "text": "the lowest domestic opportunity cost"
+      },
+      {
+        "id": "C",
+        "text": "abundant natural mineral reserves"
+      },
+      {
+        "id": "D",
+        "text": "protective tariff barriers"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Comparative advantage is defined by lower relative opportunity costs, not absolute input advantages. Even if one nation is less efficient across all goods, mutual gains arise when each specializes in the good with the lower relative opportunity cost.",
+    "difficulty": "hard",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "International Trade",
+      "Comparative Advantage"
+    ]
+  },
+  {
+    "id": "gov-prac-001",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "Political Concepts - Sovereignty",
+    "questionText": "Which fundamental attribute of a modern state denotes its supreme, independent authority to make and enforce laws without external dictates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Legitimacy"
+      },
+      {
+        "id": "B",
+        "text": "Sovereignty"
+      },
+      {
+        "id": "C",
+        "text": "Territoriality"
+      },
+      {
+        "id": "D",
+        "text": "Bicameralism"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Sovereignty, famously defined by Jean Bodin, is the supreme legal and political authority of a state over its territory and population, free from foreign subordination.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Concepts",
+      "Sovereignty",
+      "The State"
+    ]
+  },
+  {
+    "id": "gov-prac-002",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "Rule of Law",
+    "questionText": "According to A. V. Dicey’s classical formulation, the Rule of Law encompasses all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Absolute supremacy of regular law over arbitrary power"
+      },
+      {
+        "id": "B",
+        "text": "Equality of all citizens before the ordinary law"
+      },
+      {
+        "id": "C",
+        "text": "Infallibility and legal immunity of the head of government"
+      },
+      {
+        "id": "D",
+        "text": "Primacy of the constitution as the consequence of individual rights"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Dicey’s three tenets are: 1) Supremacy of law (absence of arbitrary authority), 2) Equality before the law (no one is above the law), and 3) Individual rights adjudicated by ordinary courts. Infallibility/immunity contradicts the rule of law.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Rule of Law",
+      "Dicey",
+      "Constitutional Law"
+    ]
+  },
+  {
+    "id": "gov-prac-003",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "Separation of Powers",
+    "questionText": "Baron de Montesquieu advocated for the doctrine of separation of powers primarily to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "centralize administrative command under the executive"
+      },
+      {
+        "id": "B",
+        "text": "prevent tyranny and preserve political liberty through institutional checks and balances"
+      },
+      {
+        "id": "C",
+        "text": "eliminate political opposition parties"
+      },
+      {
+        "id": "D",
+        "text": "expedite emergency legislation during wartime"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "In \"The Spirit of the Laws\" (1748), Montesquieu argued that concentrating executive, legislative, and judicial powers in one body breeds despotism. Separating them protects civil liberties through mutual checks.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Separation of Powers",
+      "Montesquieu",
+      "Political Theory"
+    ]
+  },
+  {
+    "id": "gov-prac-004",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "Forms of Government - Federalism",
+    "questionText": "In a classical federal system of government, the powers assigned exclusively to the central/federal government are contained in the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concurrent Legislative List"
+      },
+      {
+        "id": "B",
+        "text": "Exclusive Legislative List"
+      },
+      {
+        "id": "C",
+        "text": "Residual Legislative List"
+      },
+      {
+        "id": "D",
+        "text": "Delegated Judicial Charter"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "In federal constitutions (such as Nigeria’s 1999 Constitution), subjects solely reserved for the national assembly (defense, foreign policy, currency, aviation) reside in the Exclusive Legislative List. The Concurrent List is shared with states.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Federalism",
+      "Legislative Lists",
+      "Nigerian Government"
+    ]
+  },
+  {
+    "id": "gov-prac-005",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "Pre-Colonial Administration in Nigeria",
+    "questionText": "In the pre-colonial Oyo Empire, which noble organ served as the supreme constitutional check against the absolute power of the Alaafin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Ogboni Society"
+      },
+      {
+        "id": "B",
+        "text": "The Oyo Mesi"
+      },
+      {
+        "id": "C",
+        "text": "The Are Ona Kakanfo"
+      },
+      {
+        "id": "D",
+        "text": "The Esusu Council"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The Oyo Mesi, headed by the Bashorun, was the supreme council of kingmakers in the Oyo Empire. They could pronounce rejection of a despotic Alaafin by presenting him with an empty calabash or parrot eggs, compelling his suicide.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Pre-colonial Nigeria",
+      "Oyo Empire",
+      "Oyo Mesi"
+    ]
+  },
+  {
+    "id": "gov-prac-006",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "Nigerian Constitutional Development",
+    "questionText": "Which colonial constitution introduced the elective principle for the first time in Nigerian political history?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Clifford Constitution of 1922"
+      },
+      {
+        "id": "B",
+        "text": "Richards Constitution of 1946"
+      },
+      {
+        "id": "C",
+        "text": "Macpherson Constitution of 1951"
+      },
+      {
+        "id": "D",
+        "text": "Lyttelton Constitution of 1954"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Sir Hugh Clifford’s 1922 Constitution introduced the elective principle for 4 legislative council seats (3 representing Lagos and 1 representing Calabar), sparking modern political party formation in Nigeria.",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Constitutional History",
+      "Clifford Constitution",
+      "Elective Principle"
+    ]
+  },
+  {
+    "id": "gov-prac-007",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "Public Administration & Civil Service",
+    "questionText": "The constitutional doctrine that civil servants must execute state policies impartially, regardless of which political party holds power, is known as civil service:",
+    "options": [
+      {
+        "id": "A",
+        "text": "anonymity"
+      },
+      {
+        "id": "B",
+        "text": "neutrality"
+      },
+      {
+        "id": "C",
+        "text": "permanence"
+      },
+      {
+        "id": "D",
+        "text": "bureaucracy"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Political neutrality ensures that civil servants do not participate openly in partisan party politics and faithfully implement lawful governmental directives regardless of political transition.",
+    "difficulty": "easy",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "Civil Service",
+      "Public Administration",
+      "Neutrality"
+    ]
+  },
+  {
+    "id": "gov-prac-008",
+    "subjectId": "government",
+    "subjectName": "Government",
+    "topic": "International Organizations - ECOWAS",
+    "questionText": "The Economic Community of West African States (ECOWAS) was officially founded by the Treaty of Lagos signed in what year?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1960"
+      },
+      {
+        "id": "B",
+        "text": "1975"
+      },
+      {
+        "id": "C",
+        "text": "1985"
+      },
+      {
+        "id": "D",
+        "text": "1993"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ECOWAS was founded on May 28, 1975, when 15 West African heads of state signed the Treaty of Lagos under the joint diplomatic initiative of Nigeria (General Yakubu Gowon) and Togo (President Gnassingbé Eyadéma).",
+    "difficulty": "medium",
+    "provenance": "GIFTED_ORIGINAL_PRACTICE",
+    "examYear": null,
+    "verificationStatus": "curated",
+    "verifiedBy": "Gifted Educational Consultancy Academic Team",
+    "tags": [
+      "ECOWAS",
+      "International Relations",
+      "Treaty of Lagos"
+    ]
+  }
+]

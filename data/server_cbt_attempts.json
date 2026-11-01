@@ -1,0 +1,2177 @@
+[
+  {
+    "attemptId": "cbt_att_1b8b5cd16116e759274e761a2f034ed5",
+    "sessionId": "cbt_sess_258f85b892fdefc1ce2cde8e55e4f69c",
+    "studentId": "stu-1793562799147",
+    "studentName": "Student Candidate A",
+    "studentEmail": "cbt_user_a_1793562798892@test.gifted.edu.ng",
+    "examTitle": "JAMB UTME Diagnostic Sprint",
+    "mode": "subject_practice",
+    "startedAt": "2026-11-01T19:53:19.346Z",
+    "submittedAt": "2026-11-01T19:53:19.371Z",
+    "durationMinutes": 30,
+    "timeSpentSeconds": 1,
+    "totalQuestions": 8,
+    "answeredCount": 6,
+    "correctCount": 4,
+    "incorrectCount": 2,
+    "unansweredCount": 2,
+    "rawScore": 4,
+    "percentageScore": 50,
+    "scaledJambScore": 200,
+    "passed": true,
+    "subjectBreakdowns": [
+      {
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 4,
+        "incorrectCount": 0,
+        "unansweredCount": 0,
+        "scorePercentage": 100
+      },
+      {
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "totalQuestions": 4,
+        "answeredCount": 2,
+        "correctCount": 0,
+        "incorrectCount": 2,
+        "unansweredCount": 2,
+        "scorePercentage": 0
+      }
+    ],
+    "reviewDetails": [
+      {
+        "questionId": "eng-prac-002",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Antonyms",
+        "questionText": "Choose the option that is most nearly OPPOSITE in meaning to the underlined word:\n\nThe candidate gave an *evasive* answer during the screening interview.",
+        "options": [
+          {
+            "id": "A",
+            "text": "equivocal"
+          },
+          {
+            "id": "B",
+            "text": "forthright"
+          },
+          {
+            "id": "C",
+            "text": "subtle"
+          },
+          {
+            "id": "D",
+            "text": "cryptic"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "\"Evasive\" means avoiding giving a direct or honest answer. The direct antonym is \"forthright\", meaning frank, candid, and direct."
+      },
+      {
+        "questionId": "eng-prac-004",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Oral English - Stress Pattern",
+        "questionText": "Choose the word that has the correct primary stress pattern on the second syllable.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CANDIDATE"
+          },
+          {
+            "id": "B",
+            "text": "EDUCATE"
+          },
+          {
+            "id": "C",
+            "text": "CONTRIBUTE"
+          },
+          {
+            "id": "D",
+            "text": "ORGANISM"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "C",
+        "isCorrect": true,
+        "explanation": "In the word \"contribute\", the primary syllable stress falls on the second syllable: con-TRI-bute. Candidate (CAN-di-date), educate (E-du-cate), and organism (OR-gan-ism) all have primary stress on the first syllable."
+      },
+      {
+        "questionId": "eng-prac-001",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Lexis and Structure - Concord",
+        "questionText": "Neither the class prefect nor the students _______ present at the orientation symposium.",
+        "options": [
+          {
+            "id": "A",
+            "text": "was"
+          },
+          {
+            "id": "B",
+            "text": "were"
+          },
+          {
+            "id": "C",
+            "text": "is"
+          },
+          {
+            "id": "D",
+            "text": "are"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "According to the rule of proximity in subject-verb concord, when subjects are joined by \"neither... nor\", the verb agrees with the closer subject. Since \"the students\" is plural, the plural past verb \"were\" is correct."
+      },
+      {
+        "questionId": "eng-prac-005",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Reading Comprehension & Critical Analysis",
+        "passage": "Tertiary education across sub-Saharan Africa stands at a transformative crossroad. With over 60 percent of the population under 25 years of age, traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates. Digital learning frameworks and blended curricula, once dismissed as auxiliary interventions, are becoming essential pillars for democratizing access to quality higher education.",
+        "questionText": "According to the passage, why are digital learning frameworks increasingly vital in sub-Saharan Africa?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Because traditional lecturers have completely transitioned away from physical campuses."
+          },
+          {
+            "id": "B",
+            "text": "Because existing physical institutions lack the capacity to accommodate the massive youth demographic."
+          },
+          {
+            "id": "C",
+            "text": "Because online degrees carry higher international prestige than physical degrees."
+          },
+          {
+            "id": "D",
+            "text": "Because secondary schools no longer teach computer literacy."
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "The passage explicitly states that with over 60% of the population under 25, \"traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates,\" making digital frameworks essential to democratize access."
+      },
+      {
+        "questionId": "mth-prac-008",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Matrices & Determinants",
+        "questionText": "Calculate the determinant of the 2x2 matrix: [[4, -3], [2, 5]].",
+        "options": [
+          {
+            "id": "A",
+            "text": "14"
+          },
+          {
+            "id": "B",
+            "text": "26"
+          },
+          {
+            "id": "C",
+            "text": "-14"
+          },
+          {
+            "id": "D",
+            "text": "22"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "For a matrix [[a, b], [c, d]], determinant det = (a * d) - (b * c). Here det = (4 * 5) - (-3 * 2) = 20 - (-6) = 20 + 6 = 26."
+      },
+      {
+        "questionId": "mth-prac-007",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Coordinate Geometry",
+        "questionText": "Find the equation of a line that passes through the point (2, -3) and is perpendicular to the line 2x - 4y + 5 = 0.",
+        "options": [
+          {
+            "id": "A",
+            "text": "y = -2x + 1"
+          },
+          {
+            "id": "B",
+            "text": "y = 2x - 7"
+          },
+          {
+            "id": "C",
+            "text": "2y = -x - 4"
+          },
+          {
+            "id": "D",
+            "text": "y = -(1/2)x - 2"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "Rewrite 2x - 4y + 5 = 0 in slope-intercept form: 4y = 2x + 5 => y = (1/2)x + 5/4. Slope m1 = 1/2. The slope m2 of a perpendicular line satisfies m1 * m2 = -1 => m2 = -2. Using point-slope form with (2, -3): y - (-3) = -2(x - 2) => y + 3 = -2x + 4 => y = -2x + 1."
+      },
+      {
+        "questionId": "mth-prac-004",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Trigonometry",
+        "questionText": "If sin θ = 3/5 and θ is an acute angle, find the exact value of (1 + tan² θ).",
+        "options": [
+          {
+            "id": "A",
+            "text": "25/16"
+          },
+          {
+            "id": "B",
+            "text": "16/25"
+          },
+          {
+            "id": "C",
+            "text": "9/16"
+          },
+          {
+            "id": "D",
+            "text": "25/9"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "From the Pythagorean trigonometric identity, 1 + tan² θ = sec² θ = 1 / cos² θ. If sin θ = 3/5, then cos θ = √(1 - (3/5)²) = 4/5. Thus sec θ = 5/4, and sec² θ = (5/4)² = 25/16."
+      },
+      {
+        "questionId": "mth-prac-003",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Logarithms",
+        "questionText": "Evaluate log₂ 32 + log₃ 27 - log₅ 125.",
+        "options": [
+          {
+            "id": "A",
+            "text": "3"
+          },
+          {
+            "id": "B",
+            "text": "4"
+          },
+          {
+            "id": "C",
+            "text": "5"
+          },
+          {
+            "id": "D",
+            "text": "6"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "log₂ 32 = log₂ 2⁵ = 5; log₃ 27 = log₃ 3³ = 3; log₅ 125 = log₅ 5³ = 3. Expression becomes: 5 + 3 - 3 = 5."
+      }
+    ]
+  },
+  {
+    "attemptId": "cbt_att_e81036d7e278549cff76104ad2d97e34",
+    "sessionId": "cbt_sess_14935547a152336607b1981900a378ad",
+    "studentId": "stu-1793562860373",
+    "studentName": "Student Candidate A",
+    "studentEmail": "cbt_user_a_1793562860146@test.gifted.edu.ng",
+    "examTitle": "JAMB UTME Diagnostic Sprint",
+    "mode": "subject_practice",
+    "startedAt": "2026-11-01T19:54:20.561Z",
+    "submittedAt": "2026-11-01T19:54:20.580Z",
+    "durationMinutes": 30,
+    "timeSpentSeconds": 1,
+    "totalQuestions": 8,
+    "answeredCount": 6,
+    "correctCount": 1,
+    "incorrectCount": 5,
+    "unansweredCount": 2,
+    "rawScore": 1,
+    "percentageScore": 12.5,
+    "scaledJambScore": 50,
+    "passed": false,
+    "subjectBreakdowns": [
+      {
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 1,
+        "incorrectCount": 3,
+        "unansweredCount": 0,
+        "scorePercentage": 25
+      },
+      {
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "totalQuestions": 4,
+        "answeredCount": 2,
+        "correctCount": 0,
+        "incorrectCount": 2,
+        "unansweredCount": 2,
+        "scorePercentage": 0
+      }
+    ],
+    "reviewDetails": [
+      {
+        "questionId": "eng-prac-008",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Subjunctive Mood",
+        "questionText": "The faculty board insisted that the student _______ the examination committee immediately.",
+        "options": [
+          {
+            "id": "A",
+            "text": "faces"
+          },
+          {
+            "id": "B",
+            "text": "face"
+          },
+          {
+            "id": "C",
+            "text": "faced"
+          },
+          {
+            "id": "D",
+            "text": "would face"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Verbs expressing demand, insistence, or proposal (insist that, recommend that) trigger the present subjunctive mood, which requires the base/bare infinitive form of the verb regardless of the subject (\"that the student face\")."
+      },
+      {
+        "questionId": "eng-prac-001",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Lexis and Structure - Concord",
+        "questionText": "Neither the class prefect nor the students _______ present at the orientation symposium.",
+        "options": [
+          {
+            "id": "A",
+            "text": "was"
+          },
+          {
+            "id": "B",
+            "text": "were"
+          },
+          {
+            "id": "C",
+            "text": "is"
+          },
+          {
+            "id": "D",
+            "text": "are"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "According to the rule of proximity in subject-verb concord, when subjects are joined by \"neither... nor\", the verb agrees with the closer subject. Since \"the students\" is plural, the plural past verb \"were\" is correct."
+      },
+      {
+        "questionId": "eng-prac-002",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Antonyms",
+        "questionText": "Choose the option that is most nearly OPPOSITE in meaning to the underlined word:\n\nThe candidate gave an *evasive* answer during the screening interview.",
+        "options": [
+          {
+            "id": "A",
+            "text": "equivocal"
+          },
+          {
+            "id": "B",
+            "text": "forthright"
+          },
+          {
+            "id": "C",
+            "text": "subtle"
+          },
+          {
+            "id": "D",
+            "text": "cryptic"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "\"Evasive\" means avoiding giving a direct or honest answer. The direct antonym is \"forthright\", meaning frank, candid, and direct."
+      },
+      {
+        "questionId": "eng-prac-004",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Oral English - Stress Pattern",
+        "questionText": "Choose the word that has the correct primary stress pattern on the second syllable.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CANDIDATE"
+          },
+          {
+            "id": "B",
+            "text": "EDUCATE"
+          },
+          {
+            "id": "C",
+            "text": "CONTRIBUTE"
+          },
+          {
+            "id": "D",
+            "text": "ORGANISM"
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "In the word \"contribute\", the primary syllable stress falls on the second syllable: con-TRI-bute. Candidate (CAN-di-date), educate (E-du-cate), and organism (OR-gan-ism) all have primary stress on the first syllable."
+      },
+      {
+        "questionId": "mth-prac-002",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Sequences and Series (AP)",
+        "questionText": "The 3rd term of an Arithmetic Progression (A.P.) is 10 and the 8th term is 25. Determine the 15th term of the progression.",
+        "options": [
+          {
+            "id": "A",
+            "text": "42"
+          },
+          {
+            "id": "B",
+            "text": "46"
+          },
+          {
+            "id": "C",
+            "text": "48"
+          },
+          {
+            "id": "D",
+            "text": "50"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Let first term be a and common difference be d. T3 = a + 2d = 10; T8 = a + 7d = 25. Subtracting equations: 5d = 15 => d = 3. Substituting into T3: a + 2(3) = 10 => a = 4. Therefore, T15 = a + 14d = 4 + 14(3) = 4 + 42 = 46."
+      },
+      {
+        "questionId": "mth-prac-003",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Logarithms",
+        "questionText": "Evaluate log₂ 32 + log₃ 27 - log₅ 125.",
+        "options": [
+          {
+            "id": "A",
+            "text": "3"
+          },
+          {
+            "id": "B",
+            "text": "4"
+          },
+          {
+            "id": "C",
+            "text": "5"
+          },
+          {
+            "id": "D",
+            "text": "6"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "log₂ 32 = log₂ 2⁵ = 5; log₃ 27 = log₃ 3³ = 3; log₅ 125 = log₅ 5³ = 3. Expression becomes: 5 + 3 - 3 = 5."
+      },
+      {
+        "questionId": "mth-prac-006",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Probability",
+        "questionText": "A box contains 5 red balls, 4 blue balls, and 3 green balls. If two balls are drawn at random without replacement, what is the probability that both balls are red?",
+        "options": [
+          {
+            "id": "A",
+            "text": "5/33"
+          },
+          {
+            "id": "B",
+            "text": "25/144"
+          },
+          {
+            "id": "C",
+            "text": "5/12"
+          },
+          {
+            "id": "D",
+            "text": "1/6"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "Total balls = 5 + 4 + 3 = 12. P(1st Red) = 5/12. After drawing 1 red ball, 4 red balls and 11 total balls remain. P(2nd Red | 1st Red) = 4/11. P(Both Red) = (5/12) * (4/11) = 20/132 = 5/33."
+      },
+      {
+        "questionId": "mth-prac-001",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Quadratic Equations",
+        "questionText": "If the roots of the quadratic equation 2x² - 7x + 3 = 0 are α and β, calculate the value of α² + β².",
+        "options": [
+          {
+            "id": "A",
+            "text": "37/4"
+          },
+          {
+            "id": "B",
+            "text": "25/4"
+          },
+          {
+            "id": "C",
+            "text": "49/4"
+          },
+          {
+            "id": "D",
+            "text": "13/2"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "For ax² + bx + c = 0, sum of roots α + β = -b/a = 7/2, and product αβ = c/a = 3/2. Using the identity α² + β² = (α + β)² - 2αβ: (7/2)² - 2(3/2) = 49/4 - 3 = 49/4 - 12/4 = 37/4."
+      }
+    ]
+  },
+  {
+    "attemptId": "cbt_att_f417e2cf007539e38fd0c5f53b713a29",
+    "sessionId": "cbt_sess_0b2427318d53470bd6d8727b986c1208",
+    "studentId": "stu-1793564272962",
+    "studentName": "Folashade Adeleke",
+    "studentEmail": "cbt_exam_stu_1793564272729@student.gifted.edu.ng",
+    "examTitle": "UTME 4-Subject Full Simulation",
+    "mode": "full_simulation",
+    "startedAt": "2026-11-01T20:17:52.972Z",
+    "submittedAt": "2026-11-01T20:17:52.983Z",
+    "durationMinutes": 45,
+    "timeSpentSeconds": 1,
+    "totalQuestions": 16,
+    "answeredCount": 12,
+    "correctCount": 3,
+    "incorrectCount": 9,
+    "unansweredCount": 4,
+    "rawScore": 3,
+    "percentageScore": 18.8,
+    "scaledJambScore": 75,
+    "passed": false,
+    "subjectBreakdowns": [
+      {
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 1,
+        "incorrectCount": 3,
+        "unansweredCount": 0,
+        "scorePercentage": 25
+      },
+      {
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 1,
+        "incorrectCount": 3,
+        "unansweredCount": 0,
+        "scorePercentage": 25
+      },
+      {
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 1,
+        "incorrectCount": 3,
+        "unansweredCount": 0,
+        "scorePercentage": 25
+      },
+      {
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "totalQuestions": 4,
+        "answeredCount": 0,
+        "correctCount": 0,
+        "incorrectCount": 0,
+        "unansweredCount": 4,
+        "scorePercentage": 0
+      }
+    ],
+    "reviewDetails": [
+      {
+        "questionId": "eng-prac-005",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Reading Comprehension & Critical Analysis",
+        "passage": "Tertiary education across sub-Saharan Africa stands at a transformative crossroad. With over 60 percent of the population under 25 years of age, traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates. Digital learning frameworks and blended curricula, once dismissed as auxiliary interventions, are becoming essential pillars for democratizing access to quality higher education.",
+        "questionText": "According to the passage, why are digital learning frameworks increasingly vital in sub-Saharan Africa?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Because traditional lecturers have completely transitioned away from physical campuses."
+          },
+          {
+            "id": "B",
+            "text": "Because existing physical institutions lack the capacity to accommodate the massive youth demographic."
+          },
+          {
+            "id": "C",
+            "text": "Because online degrees carry higher international prestige than physical degrees."
+          },
+          {
+            "id": "D",
+            "text": "Because secondary schools no longer teach computer literacy."
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "The passage explicitly states that with over 60% of the population under 25, \"traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates,\" making digital frameworks essential to democratize access."
+      },
+      {
+        "questionId": "eng-prac-007",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Synonyms",
+        "questionText": "Select the option closest in meaning to the underlined word:\n\nThe consultant provided a *meticulous* audit of the scholarship credentials.",
+        "options": [
+          {
+            "id": "A",
+            "text": "hasty"
+          },
+          {
+            "id": "B",
+            "text": "painstaking"
+          },
+          {
+            "id": "C",
+            "text": "superficial"
+          },
+          {
+            "id": "D",
+            "text": "perfunctory"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "\"Meticulous\" denotes showing extreme care, precision, and thorough attention to detail. \"Painstaking\" is the closest synonym."
+      },
+      {
+        "questionId": "eng-prac-003",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Sentence Interpretation",
+        "questionText": "The dean remarked: \"You cannot make an omelette without breaking eggs.\" What does this statement imply?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Cooking requires careful attention to detail."
+          },
+          {
+            "id": "B",
+            "text": "Achieving significant goals inevitably requires making sacrifices or enduring unpleasant tasks."
+          },
+          {
+            "id": "C",
+            "text": "Mistakes made early in life can rarely be corrected."
+          },
+          {
+            "id": "D",
+            "text": "Academic achievements depend solely on natural intelligence."
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "The idiomatic proverb \"you cannot make an omelette without breaking eggs\" implies that one cannot accomplish something worthwhile without facing some inevitable unpleasant side effects or personal sacrifices."
+      },
+      {
+        "questionId": "eng-prac-008",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Subjunctive Mood",
+        "questionText": "The faculty board insisted that the student _______ the examination committee immediately.",
+        "options": [
+          {
+            "id": "A",
+            "text": "faces"
+          },
+          {
+            "id": "B",
+            "text": "face"
+          },
+          {
+            "id": "C",
+            "text": "faced"
+          },
+          {
+            "id": "D",
+            "text": "would face"
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Verbs expressing demand, insistence, or proposal (insist that, recommend that) trigger the present subjunctive mood, which requires the base/bare infinitive form of the verb regardless of the subject (\"that the student face\")."
+      },
+      {
+        "questionId": "mth-prac-004",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Trigonometry",
+        "questionText": "If sin θ = 3/5 and θ is an acute angle, find the exact value of (1 + tan² θ).",
+        "options": [
+          {
+            "id": "A",
+            "text": "25/16"
+          },
+          {
+            "id": "B",
+            "text": "16/25"
+          },
+          {
+            "id": "C",
+            "text": "9/16"
+          },
+          {
+            "id": "D",
+            "text": "25/9"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "A",
+        "isCorrect": true,
+        "explanation": "From the Pythagorean trigonometric identity, 1 + tan² θ = sec² θ = 1 / cos² θ. If sin θ = 3/5, then cos θ = √(1 - (3/5)²) = 4/5. Thus sec θ = 5/4, and sec² θ = (5/4)² = 25/16."
+      },
+      {
+        "questionId": "mth-prac-007",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Coordinate Geometry",
+        "questionText": "Find the equation of a line that passes through the point (2, -3) and is perpendicular to the line 2x - 4y + 5 = 0.",
+        "options": [
+          {
+            "id": "A",
+            "text": "y = -2x + 1"
+          },
+          {
+            "id": "B",
+            "text": "y = 2x - 7"
+          },
+          {
+            "id": "C",
+            "text": "2y = -x - 4"
+          },
+          {
+            "id": "D",
+            "text": "y = -(1/2)x - 2"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "Rewrite 2x - 4y + 5 = 0 in slope-intercept form: 4y = 2x + 5 => y = (1/2)x + 5/4. Slope m1 = 1/2. The slope m2 of a perpendicular line satisfies m1 * m2 = -1 => m2 = -2. Using point-slope form with (2, -3): y - (-3) = -2(x - 2) => y + 3 = -2x + 4 => y = -2x + 1."
+      },
+      {
+        "questionId": "mth-prac-002",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Sequences and Series (AP)",
+        "questionText": "The 3rd term of an Arithmetic Progression (A.P.) is 10 and the 8th term is 25. Determine the 15th term of the progression.",
+        "options": [
+          {
+            "id": "A",
+            "text": "42"
+          },
+          {
+            "id": "B",
+            "text": "46"
+          },
+          {
+            "id": "C",
+            "text": "48"
+          },
+          {
+            "id": "D",
+            "text": "50"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Let first term be a and common difference be d. T3 = a + 2d = 10; T8 = a + 7d = 25. Subtracting equations: 5d = 15 => d = 3. Substituting into T3: a + 2(3) = 10 => a = 4. Therefore, T15 = a + 14d = 4 + 14(3) = 4 + 42 = 46."
+      },
+      {
+        "questionId": "mth-prac-003",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Logarithms",
+        "questionText": "Evaluate log₂ 32 + log₃ 27 - log₅ 125.",
+        "options": [
+          {
+            "id": "A",
+            "text": "3"
+          },
+          {
+            "id": "B",
+            "text": "4"
+          },
+          {
+            "id": "C",
+            "text": "5"
+          },
+          {
+            "id": "D",
+            "text": "6"
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "log₂ 32 = log₂ 2⁵ = 5; log₃ 27 = log₃ 3³ = 3; log₅ 125 = log₅ 5³ = 3. Expression becomes: 5 + 3 - 3 = 5."
+      },
+      {
+        "questionId": "phy-prac-001",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Kinematics and Motion",
+        "questionText": "A car accelerates uniformly from rest at a rate of 2.5 m/s² for 8 seconds. What total distance does it cover during this period?",
+        "options": [
+          {
+            "id": "A",
+            "text": "60 m"
+          },
+          {
+            "id": "B",
+            "text": "80 m"
+          },
+          {
+            "id": "C",
+            "text": "100 m"
+          },
+          {
+            "id": "D",
+            "text": "160 m"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Using the kinematic equation s = ut + (1/2)at² where initial velocity u = 0, a = 2.5 m/s², and t = 8 s: s = 0 + (1/2)(2.5)(8)² = 0.5 * 2.5 * 64 = 80 meters."
+      },
+      {
+        "questionId": "phy-prac-006",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Modern Physics - Photoelectric Effect",
+        "questionText": "In a photoelectric experiment, what happens to the maximum kinetic energy of the emitted photoelectrons if the intensity of the incident light is doubled while keeping its frequency constant?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It is doubled."
+          },
+          {
+            "id": "B",
+            "text": "It remains unchanged."
+          },
+          {
+            "id": "C",
+            "text": "It is quadrupled."
+          },
+          {
+            "id": "D",
+            "text": "It decreases by half."
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "According to Einstein’s photoelectric equation KE_max = hf - W. The maximum kinetic energy depends strictly on the photon frequency f and work function W, NOT on light intensity. Doubling intensity increases the rate/number of emitted electrons, but their maximum kinetic energy remains unchanged."
+      },
+      {
+        "questionId": "phy-prac-007",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Gravitation & Planetary Motion",
+        "questionText": "If the distance between two spherical masses is reduced to half its original value, the gravitational force of attraction between them will:",
+        "options": [
+          {
+            "id": "A",
+            "text": "double"
+          },
+          {
+            "id": "B",
+            "text": "quadruple"
+          },
+          {
+            "id": "C",
+            "text": "reduce to one-fourth"
+          },
+          {
+            "id": "D",
+            "text": "remain unchanged"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Newton’s law of universal gravitation states F = G(m1*m2)/r². When distance r becomes r/2, F’ = G(m1*m2)/(r/2)² = 4 * [G(m1*m2)/r²] = 4F. The force quadruples."
+      },
+      {
+        "questionId": "phy-prac-002",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Work, Energy and Power",
+        "questionText": "An electric pump lifts 1,200 kg of water through a vertical height of 10 meters in 2 minutes. Assuming g = 10 m/s², calculate the useful power output of the pump.",
+        "options": [
+          {
+            "id": "A",
+            "text": "1,000 W"
+          },
+          {
+            "id": "B",
+            "text": "6,000 W"
+          },
+          {
+            "id": "C",
+            "text": "12,000 W"
+          },
+          {
+            "id": "D",
+            "text": "600 W"
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "Work done W = mgh = 1200 * 10 * 10 = 120,000 Joules. Time t = 2 minutes = 120 seconds. Power P = W / t = 120,000 J / 120 s = 1,000 Watts."
+      },
+      {
+        "questionId": "chm-prac-001",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Atomic Structure & Electronic Configuration",
+        "questionText": "What is the ground-state electronic configuration of an atom of Chromium (Cr, atomic number 24)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴"
+          },
+          {
+            "id": "B",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵"
+          },
+          {
+            "id": "C",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶"
+          },
+          {
+            "id": "D",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁴"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Chromium is an exception to the Aufbau principle because a half-filled 3d subshell (3d⁵) provides extra quantum mechanical exchange stability. Hence, one 4s electron is promoted to 3d: [Ar] 4s¹ 3d⁵."
+      },
+      {
+        "questionId": "chm-prac-007",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Redox Reactions & Oxidation Numbers",
+        "questionText": "Determine the oxidation state of Manganese in the permanganate ion, MnO₄⁻.",
+        "options": [
+          {
+            "id": "A",
+            "text": "+4"
+          },
+          {
+            "id": "B",
+            "text": "+6"
+          },
+          {
+            "id": "C",
+            "text": "+7"
+          },
+          {
+            "id": "D",
+            "text": "+2"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "Oxygen has an oxidation number of -2. The sum of oxidation states in the polyatomic ion equals its overall charge: Mn + 4(-2) = -1 => Mn - 8 = -1 => Mn = +7."
+      },
+      {
+        "questionId": "chm-prac-002",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Stoichiometry & Mole Concept",
+        "questionText": "Calculate the volume of carbon dioxide gas evolved at standard temperature and pressure (s.t.p.) when 10.0 g of pure calcium carbonate (CaCO₃) is completely decomposed by heat. (Molar mass of CaCO₃ = 100 g/mol; molar volume of gas at s.t.p. = 22.4 dm³).",
+        "options": [
+          {
+            "id": "A",
+            "text": "1.12 dm³"
+          },
+          {
+            "id": "B",
+            "text": "2.24 dm³"
+          },
+          {
+            "id": "C",
+            "text": "4.48 dm³"
+          },
+          {
+            "id": "D",
+            "text": "22.4 dm³"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Decomposition reaction: CaCO₃(s) -> CaO(s) + CO₂(g). Moles of CaCO₃ = 10.0 g / 100 g/mol = 0.10 mol. Since the mole ratio is 1:1, moles of CO₂ = 0.10 mol. Volume at s.t.p. = 0.10 mol * 22.4 dm³/mol = 2.24 dm³."
+      },
+      {
+        "questionId": "chm-prac-008",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Electrochemistry - Faraday’s Laws",
+        "questionText": "How many Faradays of electricity are required to deposit 1.0 mole of copper metal from a solution of copper(II) tetraoxosulphate(VI), CuSO₄?",
+        "options": [
+          {
+            "id": "A",
+            "text": "0.5 F"
+          },
+          {
+            "id": "B",
+            "text": "1.0 F"
+          },
+          {
+            "id": "C",
+            "text": "2.0 F"
+          },
+          {
+            "id": "D",
+            "text": "4.0 F"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "The reduction half-equation is: Cu²⁺(aq) + 2e⁻ -> Cu(s). Each mole of Cu²⁺ requires 2 moles of electrons. Since 1 mole of electrons equals 1 Faraday (F), depositing 1 mole of Cu requires exactly 2 Faradays."
+      }
+    ]
+  },
+  {
+    "attemptId": "cbt_att_4471c35f34a90710a842d55c23a9756c",
+    "sessionId": "cbt_sess_5995cee1a79bf07d82d026cc2e578ac4",
+    "studentId": "stu-1793564278044",
+    "studentName": "Student Candidate A",
+    "studentEmail": "cbt_user_a_1793564277827@test.gifted.edu.ng",
+    "examTitle": "JAMB UTME Diagnostic Sprint",
+    "mode": "subject_practice",
+    "startedAt": "2026-11-01T20:17:58.248Z",
+    "submittedAt": "2026-11-01T20:17:58.263Z",
+    "durationMinutes": 30,
+    "timeSpentSeconds": 1,
+    "totalQuestions": 8,
+    "answeredCount": 6,
+    "correctCount": 4,
+    "incorrectCount": 2,
+    "unansweredCount": 2,
+    "rawScore": 4,
+    "percentageScore": 50,
+    "scaledJambScore": 200,
+    "passed": true,
+    "subjectBreakdowns": [
+      {
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 2,
+        "incorrectCount": 2,
+        "unansweredCount": 0,
+        "scorePercentage": 50
+      },
+      {
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "totalQuestions": 4,
+        "answeredCount": 2,
+        "correctCount": 2,
+        "incorrectCount": 0,
+        "unansweredCount": 2,
+        "scorePercentage": 50
+      }
+    ],
+    "reviewDetails": [
+      {
+        "questionId": "eng-prac-008",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Subjunctive Mood",
+        "questionText": "The faculty board insisted that the student _______ the examination committee immediately.",
+        "options": [
+          {
+            "id": "A",
+            "text": "faces"
+          },
+          {
+            "id": "B",
+            "text": "face"
+          },
+          {
+            "id": "C",
+            "text": "faced"
+          },
+          {
+            "id": "D",
+            "text": "would face"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Verbs expressing demand, insistence, or proposal (insist that, recommend that) trigger the present subjunctive mood, which requires the base/bare infinitive form of the verb regardless of the subject (\"that the student face\")."
+      },
+      {
+        "questionId": "eng-prac-006",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Prepositional Usage",
+        "questionText": "The admissions registrar congratulated the candidate _______ her exemplary performance in the entrance examination.",
+        "options": [
+          {
+            "id": "A",
+            "text": "for"
+          },
+          {
+            "id": "B",
+            "text": "on"
+          },
+          {
+            "id": "C",
+            "text": "about"
+          },
+          {
+            "id": "D",
+            "text": "with"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "The verb \"congratulate\" idiomatically collocate with the preposition \"on\" (e.g., congratulate someone ON an achievement/performance)."
+      },
+      {
+        "questionId": "eng-prac-004",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Oral English - Stress Pattern",
+        "questionText": "Choose the word that has the correct primary stress pattern on the second syllable.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CANDIDATE"
+          },
+          {
+            "id": "B",
+            "text": "EDUCATE"
+          },
+          {
+            "id": "C",
+            "text": "CONTRIBUTE"
+          },
+          {
+            "id": "D",
+            "text": "ORGANISM"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "C",
+        "isCorrect": true,
+        "explanation": "In the word \"contribute\", the primary syllable stress falls on the second syllable: con-TRI-bute. Candidate (CAN-di-date), educate (E-du-cate), and organism (OR-gan-ism) all have primary stress on the first syllable."
+      },
+      {
+        "questionId": "eng-prac-003",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Sentence Interpretation",
+        "questionText": "The dean remarked: \"You cannot make an omelette without breaking eggs.\" What does this statement imply?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Cooking requires careful attention to detail."
+          },
+          {
+            "id": "B",
+            "text": "Achieving significant goals inevitably requires making sacrifices or enduring unpleasant tasks."
+          },
+          {
+            "id": "C",
+            "text": "Mistakes made early in life can rarely be corrected."
+          },
+          {
+            "id": "D",
+            "text": "Academic achievements depend solely on natural intelligence."
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "The idiomatic proverb \"you cannot make an omelette without breaking eggs\" implies that one cannot accomplish something worthwhile without facing some inevitable unpleasant side effects or personal sacrifices."
+      },
+      {
+        "questionId": "mth-prac-007",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Coordinate Geometry",
+        "questionText": "Find the equation of a line that passes through the point (2, -3) and is perpendicular to the line 2x - 4y + 5 = 0.",
+        "options": [
+          {
+            "id": "A",
+            "text": "y = -2x + 1"
+          },
+          {
+            "id": "B",
+            "text": "y = 2x - 7"
+          },
+          {
+            "id": "C",
+            "text": "2y = -x - 4"
+          },
+          {
+            "id": "D",
+            "text": "y = -(1/2)x - 2"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "A",
+        "isCorrect": true,
+        "explanation": "Rewrite 2x - 4y + 5 = 0 in slope-intercept form: 4y = 2x + 5 => y = (1/2)x + 5/4. Slope m1 = 1/2. The slope m2 of a perpendicular line satisfies m1 * m2 = -1 => m2 = -2. Using point-slope form with (2, -3): y - (-3) = -2(x - 2) => y + 3 = -2x + 4 => y = -2x + 1."
+      },
+      {
+        "questionId": "mth-prac-005",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Calculus - Differentiation",
+        "questionText": "Find the derivative of y = (3x² - 2)⁴ with respect to x.",
+        "options": [
+          {
+            "id": "A",
+            "text": "12x(3x² - 2)³"
+          },
+          {
+            "id": "B",
+            "text": "24x(3x² - 2)³"
+          },
+          {
+            "id": "C",
+            "text": "4(6x)(3x² - 2)⁴"
+          },
+          {
+            "id": "D",
+            "text": "6x(3x² - 2)³"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "Applying the Chain Rule: let u = 3x² - 2, so y = u⁴. dy/du = 4u³, du/dx = 6x. dy/dx = (dy/du) * (du/dx) = 4(3x² - 2)³ * (6x) = 24x(3x² - 2)³."
+      },
+      {
+        "questionId": "mth-prac-004",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Trigonometry",
+        "questionText": "If sin θ = 3/5 and θ is an acute angle, find the exact value of (1 + tan² θ).",
+        "options": [
+          {
+            "id": "A",
+            "text": "25/16"
+          },
+          {
+            "id": "B",
+            "text": "16/25"
+          },
+          {
+            "id": "C",
+            "text": "9/16"
+          },
+          {
+            "id": "D",
+            "text": "25/9"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "From the Pythagorean trigonometric identity, 1 + tan² θ = sec² θ = 1 / cos² θ. If sin θ = 3/5, then cos θ = √(1 - (3/5)²) = 4/5. Thus sec θ = 5/4, and sec² θ = (5/4)² = 25/16."
+      },
+      {
+        "questionId": "mth-prac-006",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Probability",
+        "questionText": "A box contains 5 red balls, 4 blue balls, and 3 green balls. If two balls are drawn at random without replacement, what is the probability that both balls are red?",
+        "options": [
+          {
+            "id": "A",
+            "text": "5/33"
+          },
+          {
+            "id": "B",
+            "text": "25/144"
+          },
+          {
+            "id": "C",
+            "text": "5/12"
+          },
+          {
+            "id": "D",
+            "text": "1/6"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "Total balls = 5 + 4 + 3 = 12. P(1st Red) = 5/12. After drawing 1 red ball, 4 red balls and 11 total balls remain. P(2nd Red | 1st Red) = 4/11. P(Both Red) = (5/12) * (4/11) = 20/132 = 5/33."
+      }
+    ]
+  },
+  {
+    "attemptId": "cbt_att_63127ced123da2dbd84e29df63b7b991",
+    "sessionId": "cbt_sess_3a26225d19b52d68907a9b199099cfdd",
+    "studentId": "stu-1793565429103",
+    "studentName": "Student Candidate A",
+    "studentEmail": "cbt_user_a_1793565428857@test.gifted.edu.ng",
+    "examTitle": "JAMB UTME Diagnostic Sprint",
+    "mode": "subject_practice",
+    "startedAt": "2026-11-01T20:37:09.362Z",
+    "submittedAt": "2026-11-01T20:37:09.392Z",
+    "durationMinutes": 30,
+    "timeSpentSeconds": 1,
+    "totalQuestions": 8,
+    "answeredCount": 6,
+    "correctCount": 3,
+    "incorrectCount": 3,
+    "unansweredCount": 2,
+    "rawScore": 3,
+    "percentageScore": 37.5,
+    "scaledJambScore": 150,
+    "passed": false,
+    "subjectBreakdowns": [
+      {
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 1,
+        "incorrectCount": 3,
+        "unansweredCount": 0,
+        "scorePercentage": 25
+      },
+      {
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "totalQuestions": 4,
+        "answeredCount": 2,
+        "correctCount": 2,
+        "incorrectCount": 0,
+        "unansweredCount": 2,
+        "scorePercentage": 50
+      }
+    ],
+    "reviewDetails": [
+      {
+        "questionId": "eng-prac-003",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Sentence Interpretation",
+        "questionText": "The dean remarked: \"You cannot make an omelette without breaking eggs.\" What does this statement imply?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Cooking requires careful attention to detail."
+          },
+          {
+            "id": "B",
+            "text": "Achieving significant goals inevitably requires making sacrifices or enduring unpleasant tasks."
+          },
+          {
+            "id": "C",
+            "text": "Mistakes made early in life can rarely be corrected."
+          },
+          {
+            "id": "D",
+            "text": "Academic achievements depend solely on natural intelligence."
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "The idiomatic proverb \"you cannot make an omelette without breaking eggs\" implies that one cannot accomplish something worthwhile without facing some inevitable unpleasant side effects or personal sacrifices."
+      },
+      {
+        "questionId": "eng-prac-007",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Synonyms",
+        "questionText": "Select the option closest in meaning to the underlined word:\n\nThe consultant provided a *meticulous* audit of the scholarship credentials.",
+        "options": [
+          {
+            "id": "A",
+            "text": "hasty"
+          },
+          {
+            "id": "B",
+            "text": "painstaking"
+          },
+          {
+            "id": "C",
+            "text": "superficial"
+          },
+          {
+            "id": "D",
+            "text": "perfunctory"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "\"Meticulous\" denotes showing extreme care, precision, and thorough attention to detail. \"Painstaking\" is the closest synonym."
+      },
+      {
+        "questionId": "eng-prac-008",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Subjunctive Mood",
+        "questionText": "The faculty board insisted that the student _______ the examination committee immediately.",
+        "options": [
+          {
+            "id": "A",
+            "text": "faces"
+          },
+          {
+            "id": "B",
+            "text": "face"
+          },
+          {
+            "id": "C",
+            "text": "faced"
+          },
+          {
+            "id": "D",
+            "text": "would face"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Verbs expressing demand, insistence, or proposal (insist that, recommend that) trigger the present subjunctive mood, which requires the base/bare infinitive form of the verb regardless of the subject (\"that the student face\")."
+      },
+      {
+        "questionId": "eng-prac-004",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Oral English - Stress Pattern",
+        "questionText": "Choose the word that has the correct primary stress pattern on the second syllable.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CANDIDATE"
+          },
+          {
+            "id": "B",
+            "text": "EDUCATE"
+          },
+          {
+            "id": "C",
+            "text": "CONTRIBUTE"
+          },
+          {
+            "id": "D",
+            "text": "ORGANISM"
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "In the word \"contribute\", the primary syllable stress falls on the second syllable: con-TRI-bute. Candidate (CAN-di-date), educate (E-du-cate), and organism (OR-gan-ism) all have primary stress on the first syllable."
+      },
+      {
+        "questionId": "mth-prac-007",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Coordinate Geometry",
+        "questionText": "Find the equation of a line that passes through the point (2, -3) and is perpendicular to the line 2x - 4y + 5 = 0.",
+        "options": [
+          {
+            "id": "A",
+            "text": "y = -2x + 1"
+          },
+          {
+            "id": "B",
+            "text": "y = 2x - 7"
+          },
+          {
+            "id": "C",
+            "text": "2y = -x - 4"
+          },
+          {
+            "id": "D",
+            "text": "y = -(1/2)x - 2"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "A",
+        "isCorrect": true,
+        "explanation": "Rewrite 2x - 4y + 5 = 0 in slope-intercept form: 4y = 2x + 5 => y = (1/2)x + 5/4. Slope m1 = 1/2. The slope m2 of a perpendicular line satisfies m1 * m2 = -1 => m2 = -2. Using point-slope form with (2, -3): y - (-3) = -2(x - 2) => y + 3 = -2x + 4 => y = -2x + 1."
+      },
+      {
+        "questionId": "mth-prac-002",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Sequences and Series (AP)",
+        "questionText": "The 3rd term of an Arithmetic Progression (A.P.) is 10 and the 8th term is 25. Determine the 15th term of the progression.",
+        "options": [
+          {
+            "id": "A",
+            "text": "42"
+          },
+          {
+            "id": "B",
+            "text": "46"
+          },
+          {
+            "id": "C",
+            "text": "48"
+          },
+          {
+            "id": "D",
+            "text": "50"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "Let first term be a and common difference be d. T3 = a + 2d = 10; T8 = a + 7d = 25. Subtracting equations: 5d = 15 => d = 3. Substituting into T3: a + 2(3) = 10 => a = 4. Therefore, T15 = a + 14d = 4 + 14(3) = 4 + 42 = 46."
+      },
+      {
+        "questionId": "mth-prac-008",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Matrices & Determinants",
+        "questionText": "Calculate the determinant of the 2x2 matrix: [[4, -3], [2, 5]].",
+        "options": [
+          {
+            "id": "A",
+            "text": "14"
+          },
+          {
+            "id": "B",
+            "text": "26"
+          },
+          {
+            "id": "C",
+            "text": "-14"
+          },
+          {
+            "id": "D",
+            "text": "22"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "For a matrix [[a, b], [c, d]], determinant det = (a * d) - (b * c). Here det = (4 * 5) - (-3 * 2) = 20 - (-6) = 20 + 6 = 26."
+      },
+      {
+        "questionId": "mth-prac-004",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Trigonometry",
+        "questionText": "If sin θ = 3/5 and θ is an acute angle, find the exact value of (1 + tan² θ).",
+        "options": [
+          {
+            "id": "A",
+            "text": "25/16"
+          },
+          {
+            "id": "B",
+            "text": "16/25"
+          },
+          {
+            "id": "C",
+            "text": "9/16"
+          },
+          {
+            "id": "D",
+            "text": "25/9"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "From the Pythagorean trigonometric identity, 1 + tan² θ = sec² θ = 1 / cos² θ. If sin θ = 3/5, then cos θ = √(1 - (3/5)²) = 4/5. Thus sec θ = 5/4, and sec² θ = (5/4)² = 25/16."
+      }
+    ]
+  },
+  {
+    "attemptId": "cbt_att_2f410ddf3c36ad9107a5cd597d89c106",
+    "sessionId": "cbt_sess_1df2b0a9f2980a9179619fe82359e66c",
+    "studentId": "stu-1793565435734",
+    "studentName": "Folashade Adeleke",
+    "studentEmail": "cbt_exam_stu_1793565435485@student.gifted.edu.ng",
+    "examTitle": "UTME 4-Subject Full Simulation",
+    "mode": "full_simulation",
+    "startedAt": "2026-11-01T20:37:15.747Z",
+    "submittedAt": "2026-11-01T20:37:15.757Z",
+    "durationMinutes": 45,
+    "timeSpentSeconds": 1,
+    "totalQuestions": 16,
+    "answeredCount": 12,
+    "correctCount": 1,
+    "incorrectCount": 11,
+    "unansweredCount": 4,
+    "rawScore": 1,
+    "percentageScore": 6.3,
+    "scaledJambScore": 25,
+    "passed": false,
+    "subjectBreakdowns": [
+      {
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 0,
+        "incorrectCount": 4,
+        "unansweredCount": 0,
+        "scorePercentage": 0
+      },
+      {
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 0,
+        "incorrectCount": 4,
+        "unansweredCount": 0,
+        "scorePercentage": 0
+      },
+      {
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "totalQuestions": 4,
+        "answeredCount": 4,
+        "correctCount": 1,
+        "incorrectCount": 3,
+        "unansweredCount": 0,
+        "scorePercentage": 25
+      },
+      {
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "totalQuestions": 4,
+        "answeredCount": 0,
+        "correctCount": 0,
+        "incorrectCount": 0,
+        "unansweredCount": 4,
+        "scorePercentage": 0
+      }
+    ],
+    "reviewDetails": [
+      {
+        "questionId": "eng-prac-001",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Lexis and Structure - Concord",
+        "questionText": "Neither the class prefect nor the students _______ present at the orientation symposium.",
+        "options": [
+          {
+            "id": "A",
+            "text": "was"
+          },
+          {
+            "id": "B",
+            "text": "were"
+          },
+          {
+            "id": "C",
+            "text": "is"
+          },
+          {
+            "id": "D",
+            "text": "are"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "According to the rule of proximity in subject-verb concord, when subjects are joined by \"neither... nor\", the verb agrees with the closer subject. Since \"the students\" is plural, the plural past verb \"were\" is correct."
+      },
+      {
+        "questionId": "eng-prac-004",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Oral English - Stress Pattern",
+        "questionText": "Choose the word that has the correct primary stress pattern on the second syllable.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CANDIDATE"
+          },
+          {
+            "id": "B",
+            "text": "EDUCATE"
+          },
+          {
+            "id": "C",
+            "text": "CONTRIBUTE"
+          },
+          {
+            "id": "D",
+            "text": "ORGANISM"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "In the word \"contribute\", the primary syllable stress falls on the second syllable: con-TRI-bute. Candidate (CAN-di-date), educate (E-du-cate), and organism (OR-gan-ism) all have primary stress on the first syllable."
+      },
+      {
+        "questionId": "eng-prac-002",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Antonyms",
+        "questionText": "Choose the option that is most nearly OPPOSITE in meaning to the underlined word:\n\nThe candidate gave an *evasive* answer during the screening interview.",
+        "options": [
+          {
+            "id": "A",
+            "text": "equivocal"
+          },
+          {
+            "id": "B",
+            "text": "forthright"
+          },
+          {
+            "id": "C",
+            "text": "subtle"
+          },
+          {
+            "id": "D",
+            "text": "cryptic"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "\"Evasive\" means avoiding giving a direct or honest answer. The direct antonym is \"forthright\", meaning frank, candid, and direct."
+      },
+      {
+        "questionId": "eng-prac-005",
+        "subjectId": "english",
+        "subjectName": "Use of English",
+        "topic": "Reading Comprehension & Critical Analysis",
+        "passage": "Tertiary education across sub-Saharan Africa stands at a transformative crossroad. With over 60 percent of the population under 25 years of age, traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates. Digital learning frameworks and blended curricula, once dismissed as auxiliary interventions, are becoming essential pillars for democratizing access to quality higher education.",
+        "questionText": "According to the passage, why are digital learning frameworks increasingly vital in sub-Saharan Africa?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Because traditional lecturers have completely transitioned away from physical campuses."
+          },
+          {
+            "id": "B",
+            "text": "Because existing physical institutions lack the capacity to accommodate the massive youth demographic."
+          },
+          {
+            "id": "C",
+            "text": "Because online degrees carry higher international prestige than physical degrees."
+          },
+          {
+            "id": "D",
+            "text": "Because secondary schools no longer teach computer literacy."
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "The passage explicitly states that with over 60% of the population under 25, \"traditional brick-and-mortar universities struggle to absorb the surge of qualified secondary school graduates,\" making digital frameworks essential to democratize access."
+      },
+      {
+        "questionId": "mth-prac-005",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Calculus - Differentiation",
+        "questionText": "Find the derivative of y = (3x² - 2)⁴ with respect to x.",
+        "options": [
+          {
+            "id": "A",
+            "text": "12x(3x² - 2)³"
+          },
+          {
+            "id": "B",
+            "text": "24x(3x² - 2)³"
+          },
+          {
+            "id": "C",
+            "text": "4(6x)(3x² - 2)⁴"
+          },
+          {
+            "id": "D",
+            "text": "6x(3x² - 2)³"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Applying the Chain Rule: let u = 3x² - 2, so y = u⁴. dy/du = 4u³, du/dx = 6x. dy/dx = (dy/du) * (du/dx) = 4(3x² - 2)³ * (6x) = 24x(3x² - 2)³."
+      },
+      {
+        "questionId": "mth-prac-004",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Trigonometry",
+        "questionText": "If sin θ = 3/5 and θ is an acute angle, find the exact value of (1 + tan² θ).",
+        "options": [
+          {
+            "id": "A",
+            "text": "25/16"
+          },
+          {
+            "id": "B",
+            "text": "16/25"
+          },
+          {
+            "id": "C",
+            "text": "9/16"
+          },
+          {
+            "id": "D",
+            "text": "25/9"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "From the Pythagorean trigonometric identity, 1 + tan² θ = sec² θ = 1 / cos² θ. If sin θ = 3/5, then cos θ = √(1 - (3/5)²) = 4/5. Thus sec θ = 5/4, and sec² θ = (5/4)² = 25/16."
+      },
+      {
+        "questionId": "mth-prac-001",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Quadratic Equations",
+        "questionText": "If the roots of the quadratic equation 2x² - 7x + 3 = 0 are α and β, calculate the value of α² + β².",
+        "options": [
+          {
+            "id": "A",
+            "text": "37/4"
+          },
+          {
+            "id": "B",
+            "text": "25/4"
+          },
+          {
+            "id": "C",
+            "text": "49/4"
+          },
+          {
+            "id": "D",
+            "text": "13/2"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "For ax² + bx + c = 0, sum of roots α + β = -b/a = 7/2, and product αβ = c/a = 3/2. Using the identity α² + β² = (α + β)² - 2αβ: (7/2)² - 2(3/2) = 49/4 - 3 = 49/4 - 12/4 = 37/4."
+      },
+      {
+        "questionId": "mth-prac-007",
+        "subjectId": "mathematics",
+        "subjectName": "Mathematics",
+        "topic": "Coordinate Geometry",
+        "questionText": "Find the equation of a line that passes through the point (2, -3) and is perpendicular to the line 2x - 4y + 5 = 0.",
+        "options": [
+          {
+            "id": "A",
+            "text": "y = -2x + 1"
+          },
+          {
+            "id": "B",
+            "text": "y = 2x - 7"
+          },
+          {
+            "id": "C",
+            "text": "2y = -x - 4"
+          },
+          {
+            "id": "D",
+            "text": "y = -(1/2)x - 2"
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "A",
+        "isCorrect": false,
+        "explanation": "Rewrite 2x - 4y + 5 = 0 in slope-intercept form: 4y = 2x + 5 => y = (1/2)x + 5/4. Slope m1 = 1/2. The slope m2 of a perpendicular line satisfies m1 * m2 = -1 => m2 = -2. Using point-slope form with (2, -3): y - (-3) = -2(x - 2) => y + 3 = -2x + 4 => y = -2x + 1."
+      },
+      {
+        "questionId": "phy-prac-001",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Kinematics and Motion",
+        "questionText": "A car accelerates uniformly from rest at a rate of 2.5 m/s² for 8 seconds. What total distance does it cover during this period?",
+        "options": [
+          {
+            "id": "A",
+            "text": "60 m"
+          },
+          {
+            "id": "B",
+            "text": "80 m"
+          },
+          {
+            "id": "C",
+            "text": "100 m"
+          },
+          {
+            "id": "D",
+            "text": "160 m"
+          }
+        ],
+        "selectedOption": "A",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Using the kinematic equation s = ut + (1/2)at² where initial velocity u = 0, a = 2.5 m/s², and t = 8 s: s = 0 + (1/2)(2.5)(8)² = 0.5 * 2.5 * 64 = 80 meters."
+      },
+      {
+        "questionId": "phy-prac-007",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Gravitation & Planetary Motion",
+        "questionText": "If the distance between two spherical masses is reduced to half its original value, the gravitational force of attraction between them will:",
+        "options": [
+          {
+            "id": "A",
+            "text": "double"
+          },
+          {
+            "id": "B",
+            "text": "quadruple"
+          },
+          {
+            "id": "C",
+            "text": "reduce to one-fourth"
+          },
+          {
+            "id": "D",
+            "text": "remain unchanged"
+          }
+        ],
+        "selectedOption": "B",
+        "correctOption": "B",
+        "isCorrect": true,
+        "explanation": "Newton’s law of universal gravitation states F = G(m1*m2)/r². When distance r becomes r/2, F’ = G(m1*m2)/(r/2)² = 4 * [G(m1*m2)/r²] = 4F. The force quadruples."
+      },
+      {
+        "questionId": "phy-prac-003",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Waves and Optics - Refraction",
+        "questionText": "The refractive index of crown glass is 1.50. If the speed of light in vacuum is 3.0 x 10⁸ m/s, what is the speed of light inside the glass?",
+        "options": [
+          {
+            "id": "A",
+            "text": "1.5 x 10⁸ m/s"
+          },
+          {
+            "id": "B",
+            "text": "2.0 x 10⁸ m/s"
+          },
+          {
+            "id": "C",
+            "text": "2.5 x 10⁸ m/s"
+          },
+          {
+            "id": "D",
+            "text": "4.5 x 10⁸ m/s"
+          }
+        ],
+        "selectedOption": "C",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Refractive index n = c / v, where c is speed of light in vacuum and v is speed in medium. Thus v = c / n = (3.0 x 10⁸ m/s) / 1.50 = 2.0 x 10⁸ m/s."
+      },
+      {
+        "questionId": "phy-prac-006",
+        "subjectId": "physics",
+        "subjectName": "Physics",
+        "topic": "Modern Physics - Photoelectric Effect",
+        "questionText": "In a photoelectric experiment, what happens to the maximum kinetic energy of the emitted photoelectrons if the intensity of the incident light is doubled while keeping its frequency constant?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It is doubled."
+          },
+          {
+            "id": "B",
+            "text": "It remains unchanged."
+          },
+          {
+            "id": "C",
+            "text": "It is quadrupled."
+          },
+          {
+            "id": "D",
+            "text": "It decreases by half."
+          }
+        ],
+        "selectedOption": "D",
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "According to Einstein’s photoelectric equation KE_max = hf - W. The maximum kinetic energy depends strictly on the photon frequency f and work function W, NOT on light intensity. Doubling intensity increases the rate/number of emitted electrons, but their maximum kinetic energy remains unchanged."
+      },
+      {
+        "questionId": "chm-prac-001",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Atomic Structure & Electronic Configuration",
+        "questionText": "What is the ground-state electronic configuration of an atom of Chromium (Cr, atomic number 24)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴"
+          },
+          {
+            "id": "B",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵"
+          },
+          {
+            "id": "C",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶"
+          },
+          {
+            "id": "D",
+            "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁴"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "Chromium is an exception to the Aufbau principle because a half-filled 3d subshell (3d⁵) provides extra quantum mechanical exchange stability. Hence, one 4s electron is promoted to 3d: [Ar] 4s¹ 3d⁵."
+      },
+      {
+        "questionId": "chm-prac-003",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Periodic Table Trends",
+        "questionText": "Which of the following elements has the highest first ionization energy?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Sodium (Na)"
+          },
+          {
+            "id": "B",
+            "text": "Magnesium (Mg)"
+          },
+          {
+            "id": "C",
+            "text": "Aluminum (Al)"
+          },
+          {
+            "id": "D",
+            "text": "Chlorine (Cl)"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "D",
+        "isCorrect": false,
+        "explanation": "First ionization energy generally increases across a period from left to right due to increasing effective nuclear charge and smaller atomic radius. Among Period 3 elements listed, Chlorine (Cl, Group 17) has the highest nuclear attraction for its valence electrons, thus the highest ionization energy."
+      },
+      {
+        "questionId": "chm-prac-004",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Chemical Equilibrium - Le Chatelier",
+        "questionText": "For the exothermic synthesis of ammonia: N₂(g) + 3H₂(g) <=> 2NH₃(g) (ΔH < 0), which combination of conditions will shift the equilibrium position to the right (increasing yield)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "High temperature and low pressure"
+          },
+          {
+            "id": "B",
+            "text": "Low temperature and high pressure"
+          },
+          {
+            "id": "C",
+            "text": "High temperature and high pressure"
+          },
+          {
+            "id": "D",
+            "text": "Low temperature and low pressure"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "B",
+        "isCorrect": false,
+        "explanation": "By Le Chatelier’s principle: 1) Because the forward reaction is exothermic (ΔH < 0), lowering temperature favors the exothermic direction to produce heat. 2) 4 moles of gas reactants produce 2 moles of gas product; increasing pressure shifts equilibrium toward fewer gas moles (the right). Thus, low temperature and high pressure maximize yield."
+      },
+      {
+        "questionId": "chm-prac-006",
+        "subjectId": "chemistry",
+        "subjectName": "Chemistry",
+        "topic": "Organic Chemistry - Hydrocarbons",
+        "questionText": "Which of the following organic reagents can be used to distinguish an alkyne with a terminal triple bond (like ethyne) from an alkene (like ethene)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Bromine water in CCl₄"
+          },
+          {
+            "id": "B",
+            "text": "Acidified KMnO₄ solution"
+          },
+          {
+            "id": "C",
+            "text": "Ammoniacal silver nitrate solution (Tollens’ reagent)"
+          },
+          {
+            "id": "D",
+            "text": "Concentrated tetraoxosulphate(VI) acid"
+          }
+        ],
+        "selectedOption": null,
+        "correctOption": "C",
+        "isCorrect": false,
+        "explanation": "Terminal alkynes have weakly acidic terminal hydrogen atoms that react with ammoniacal silver nitrate (Tollens’ reagent) to yield a white precipitate of silver acetylide/dicarbide. Alkenes do not form this precipitate."
+      }
+    ]
+  }
+]

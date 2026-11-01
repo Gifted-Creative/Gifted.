@@ -1,0 +1,522 @@
+[
+  {
+    "id": "cbt_sess_258f85b892fdefc1ce2cde8e55e4f69c",
+    "studentId": "stu-1793562799147",
+    "studentEmail": "cbt_user_a_1793562798892@test.gifted.edu.ng",
+    "studentName": "Student Candidate A",
+    "config": {
+      "title": "JAMB UTME Diagnostic Sprint",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "english",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "mathematics",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 30,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eng-prac-002",
+      "eng-prac-004",
+      "eng-prac-001",
+      "eng-prac-005",
+      "mth-prac-008",
+      "mth-prac-007",
+      "mth-prac-004",
+      "mth-prac-003"
+    ],
+    "startedAt": 1793562799346,
+    "durationMinutes": 30,
+    "serverDeadline": 1793564629346,
+    "answers": {
+      "eng-prac-002": "B",
+      "eng-prac-004": "C",
+      "eng-prac-001": "B",
+      "eng-prac-005": "B",
+      "mth-prac-008": "A",
+      "mth-prac-007": "B"
+    },
+    "flaggedQuestionIds": [
+      "eng-prac-004"
+    ],
+    "status": "SUBMITTED",
+    "lastCheckpointAt": 1793562799365,
+    "submittedAt": 1793562799371
+  },
+  {
+    "id": "cbt_sess_14935547a152336607b1981900a378ad",
+    "studentId": "stu-1793562860373",
+    "studentEmail": "cbt_user_a_1793562860146@test.gifted.edu.ng",
+    "studentName": "Student Candidate A",
+    "config": {
+      "title": "JAMB UTME Diagnostic Sprint",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "english",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "mathematics",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 30,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eng-prac-008",
+      "eng-prac-001",
+      "eng-prac-002",
+      "eng-prac-004",
+      "mth-prac-002",
+      "mth-prac-003",
+      "mth-prac-006",
+      "mth-prac-001"
+    ],
+    "startedAt": 1793562860561,
+    "durationMinutes": 30,
+    "serverDeadline": 1793564690561,
+    "answers": {
+      "eng-prac-008": "A",
+      "eng-prac-001": "B",
+      "eng-prac-002": "C",
+      "eng-prac-004": "D",
+      "mth-prac-002": "A",
+      "mth-prac-003": "B"
+    },
+    "flaggedQuestionIds": [
+      "eng-prac-001"
+    ],
+    "status": "SUBMITTED",
+    "lastCheckpointAt": 1793562860576,
+    "submittedAt": 1793562860580
+  },
+  {
+    "id": "cbt_sess_4836d4ff6e4662130b13e59864a60b3e",
+    "studentId": "stu-1793562860373",
+    "studentEmail": "cbt_user_a_1793562860146@test.gifted.edu.ng",
+    "studentName": "Student Candidate A",
+    "config": {
+      "title": "CBT Practice Test",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "biology",
+          "questionCount": 2
+        }
+      ],
+      "durationMinutes": 10,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "bio-prac-001",
+      "bio-prac-003"
+    ],
+    "startedAt": 1793562860599,
+    "durationMinutes": 10,
+    "serverDeadline": 1793563490599,
+    "answers": {},
+    "flaggedQuestionIds": [],
+    "status": "IN_PROGRESS",
+    "lastCheckpointAt": 1793562860599
+  },
+  {
+    "id": "cbt_sess_74b1498baccc294b38c393b4a35336e0",
+    "studentId": "stu-1793564272962",
+    "studentEmail": "cbt_exam_stu_1793564272729@student.gifted.edu.ng",
+    "studentName": "Folashade Adeleke",
+    "config": {
+      "title": "Economics Quick Sprint",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "economics",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 15,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eco-prac-001",
+      "eco-prac-007",
+      "eco-prac-005",
+      "eco-prac-004"
+    ],
+    "startedAt": 1793564272969,
+    "durationMinutes": 15,
+    "serverDeadline": 1793565202969,
+    "answers": {},
+    "flaggedQuestionIds": [],
+    "status": "IN_PROGRESS",
+    "lastCheckpointAt": 1793564272969
+  },
+  {
+    "id": "cbt_sess_0b2427318d53470bd6d8727b986c1208",
+    "studentId": "stu-1793564272962",
+    "studentEmail": "cbt_exam_stu_1793564272729@student.gifted.edu.ng",
+    "studentName": "Folashade Adeleke",
+    "config": {
+      "title": "UTME 4-Subject Full Simulation",
+      "mode": "full_simulation",
+      "subjects": [
+        {
+          "subjectId": "english",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "mathematics",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "physics",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "chemistry",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 45,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eng-prac-005",
+      "eng-prac-007",
+      "eng-prac-003",
+      "eng-prac-008",
+      "mth-prac-004",
+      "mth-prac-007",
+      "mth-prac-002",
+      "mth-prac-003",
+      "phy-prac-001",
+      "phy-prac-006",
+      "phy-prac-007",
+      "phy-prac-002",
+      "chm-prac-001",
+      "chm-prac-007",
+      "chm-prac-002",
+      "chm-prac-008"
+    ],
+    "startedAt": 1793564272972,
+    "durationMinutes": 45,
+    "serverDeadline": 1793567002972,
+    "answers": {
+      "eng-prac-005": "A",
+      "eng-prac-007": "B",
+      "eng-prac-003": "C",
+      "eng-prac-008": "D",
+      "mth-prac-004": "A",
+      "mth-prac-007": "B",
+      "mth-prac-002": "C",
+      "mth-prac-003": "D",
+      "phy-prac-001": "A",
+      "phy-prac-006": "B",
+      "phy-prac-007": "C",
+      "phy-prac-002": "D"
+    },
+    "flaggedQuestionIds": [
+      "eng-prac-003"
+    ],
+    "status": "SUBMITTED",
+    "lastCheckpointAt": 1793564272977,
+    "submittedAt": 1793564272983
+  },
+  {
+    "id": "cbt_sess_5995cee1a79bf07d82d026cc2e578ac4",
+    "studentId": "stu-1793564278044",
+    "studentEmail": "cbt_user_a_1793564277827@test.gifted.edu.ng",
+    "studentName": "Student Candidate A",
+    "config": {
+      "title": "JAMB UTME Diagnostic Sprint",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "english",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "mathematics",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 30,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eng-prac-008",
+      "eng-prac-006",
+      "eng-prac-004",
+      "eng-prac-003",
+      "mth-prac-007",
+      "mth-prac-005",
+      "mth-prac-004",
+      "mth-prac-006"
+    ],
+    "startedAt": 1793564278248,
+    "durationMinutes": 30,
+    "serverDeadline": 1793566108248,
+    "answers": {
+      "eng-prac-008": "A",
+      "eng-prac-006": "B",
+      "eng-prac-004": "C",
+      "eng-prac-003": "D",
+      "mth-prac-007": "A",
+      "mth-prac-005": "B"
+    },
+    "flaggedQuestionIds": [
+      "eng-prac-006"
+    ],
+    "status": "SUBMITTED",
+    "lastCheckpointAt": 1793564278259,
+    "submittedAt": 1793564278263
+  },
+  {
+    "id": "cbt_sess_e2fe02d5702141c53aa5d24a640e8f8d",
+    "studentId": "stu-1793564278044",
+    "studentEmail": "cbt_user_a_1793564277827@test.gifted.edu.ng",
+    "studentName": "Student Candidate A",
+    "config": {
+      "title": "CBT Practice Test",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "biology",
+          "questionCount": 2
+        }
+      ],
+      "durationMinutes": 10,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "bio-prac-006",
+      "bio-prac-003"
+    ],
+    "startedAt": 1793564278280,
+    "durationMinutes": 10,
+    "serverDeadline": 1793564908280,
+    "answers": {},
+    "flaggedQuestionIds": [],
+    "status": "IN_PROGRESS",
+    "lastCheckpointAt": 1793564278280
+  },
+  {
+    "id": "cbt_sess_3a26225d19b52d68907a9b199099cfdd",
+    "studentId": "stu-1793565429103",
+    "studentEmail": "cbt_user_a_1793565428857@test.gifted.edu.ng",
+    "studentName": "Student Candidate A",
+    "config": {
+      "title": "JAMB UTME Diagnostic Sprint",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "english",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "mathematics",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 30,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eng-prac-003",
+      "eng-prac-007",
+      "eng-prac-008",
+      "eng-prac-004",
+      "mth-prac-007",
+      "mth-prac-002",
+      "mth-prac-008",
+      "mth-prac-004"
+    ],
+    "startedAt": 1793565429362,
+    "durationMinutes": 30,
+    "serverDeadline": 1793567259362,
+    "answers": {
+      "eng-prac-003": "A",
+      "eng-prac-007": "B",
+      "eng-prac-008": "C",
+      "eng-prac-004": "D",
+      "mth-prac-007": "A",
+      "mth-prac-002": "B"
+    },
+    "flaggedQuestionIds": [
+      "eng-prac-007"
+    ],
+    "status": "SUBMITTED",
+    "lastCheckpointAt": 1793565429388,
+    "submittedAt": 1793565429392
+  },
+  {
+    "id": "cbt_sess_25276c87b40f27e698e2e55a85a0ea41",
+    "studentId": "stu-1793565429103",
+    "studentEmail": "cbt_user_a_1793565428857@test.gifted.edu.ng",
+    "studentName": "Student Candidate A",
+    "config": {
+      "title": "CBT Practice Test",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "biology",
+          "questionCount": 2
+        }
+      ],
+      "durationMinutes": 10,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "bio-prac-005",
+      "bio-prac-002"
+    ],
+    "startedAt": 1793565429417,
+    "durationMinutes": 10,
+    "serverDeadline": 1793566059417,
+    "answers": {},
+    "flaggedQuestionIds": [],
+    "status": "IN_PROGRESS",
+    "lastCheckpointAt": 1793565429417
+  },
+  {
+    "id": "cbt_sess_bb6a3b4b8d43e016e4ebbe710ee68eec",
+    "studentId": "stu-1793565435734",
+    "studentEmail": "cbt_exam_stu_1793565435485@student.gifted.edu.ng",
+    "studentName": "Folashade Adeleke",
+    "config": {
+      "title": "Economics Quick Sprint",
+      "mode": "subject_practice",
+      "subjects": [
+        {
+          "subjectId": "economics",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 15,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eco-prac-004",
+      "eco-prac-008",
+      "eco-prac-007",
+      "eco-prac-005"
+    ],
+    "startedAt": 1793565435742,
+    "durationMinutes": 15,
+    "serverDeadline": 1793566365742,
+    "answers": {},
+    "flaggedQuestionIds": [],
+    "status": "IN_PROGRESS",
+    "lastCheckpointAt": 1793565435742
+  },
+  {
+    "id": "cbt_sess_1df2b0a9f2980a9179619fe82359e66c",
+    "studentId": "stu-1793565435734",
+    "studentEmail": "cbt_exam_stu_1793565435485@student.gifted.edu.ng",
+    "studentName": "Folashade Adeleke",
+    "config": {
+      "title": "UTME 4-Subject Full Simulation",
+      "mode": "full_simulation",
+      "subjects": [
+        {
+          "subjectId": "english",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "mathematics",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "physics",
+          "questionCount": 4
+        },
+        {
+          "subjectId": "chemistry",
+          "questionCount": 4
+        }
+      ],
+      "durationMinutes": 45,
+      "randomizeQuestions": true,
+      "randomizeOptions": false,
+      "negativeMarking": false,
+      "negativeMarkPenalty": 0.25
+    },
+    "questionIds": [
+      "eng-prac-001",
+      "eng-prac-004",
+      "eng-prac-002",
+      "eng-prac-005",
+      "mth-prac-005",
+      "mth-prac-004",
+      "mth-prac-001",
+      "mth-prac-007",
+      "phy-prac-001",
+      "phy-prac-007",
+      "phy-prac-003",
+      "phy-prac-006",
+      "chm-prac-001",
+      "chm-prac-003",
+      "chm-prac-004",
+      "chm-prac-006"
+    ],
+    "startedAt": 1793565435747,
+    "durationMinutes": 45,
+    "serverDeadline": 1793568165747,
+    "answers": {
+      "eng-prac-001": "A",
+      "eng-prac-004": "B",
+      "eng-prac-002": "C",
+      "eng-prac-005": "D",
+      "mth-prac-005": "A",
+      "mth-prac-004": "B",
+      "mth-prac-001": "C",
+      "mth-prac-007": "D",
+      "phy-prac-001": "A",
+      "phy-prac-007": "B",
+      "phy-prac-003": "C",
+      "phy-prac-006": "D"
+    },
+    "flaggedQuestionIds": [
+      "eng-prac-002"
+    ],
+    "status": "SUBMITTED",
+    "lastCheckpointAt": 1793565435751,
+    "submittedAt": 1793565435757
+  }
+]

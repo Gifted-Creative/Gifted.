@@ -1,282 +1,264 @@
 import React, { useState, useEffect } from 'react';
-import { AuthProvider, useAuth } from './context/AuthContext';
-import { NotificationProvider, useNotifications } from './context/NotificationContext';
-import { Header } from './components/common/Header';
-import { Sidebar } from './components/common/Sidebar';
-import { RightSidebar } from './components/common/RightSidebar';
-import { MobileNav } from './components/common/MobileNav';
-import { NotificationToastContainer } from './components/common/NotificationToast';
-import { LandingPage } from './components/auth/LandingPage';
-import { AuthModal } from './components/auth/AuthModal';
-import { OnboardingModal } from './components/auth/OnboardingModal';
-import { Feed } from './components/feed/Feed';
-import { ExploreView } from './components/explore/ExploreView';
-import { CommunitiesView } from './components/communities/CommunitiesView';
-import { DirectMessenger } from './components/chat/DirectMessenger';
-import { NotificationsView } from './components/notifications/NotificationsView';
-import { SavedPostsView } from './components/saved/SavedPostsView';
-import { ProfileView } from './components/profile/ProfileView';
-import { AdminDashboardView } from './components/admin/AdminDashboardView';
-import { SettingsView } from './components/settings/SettingsView';
-import { ReportModal } from './components/common/ReportModal';
-import { PostComposer } from './components/feed/PostComposer';
-import { User } from './types';
-import { X } from 'lucide-react';
+import { AdminProvider, useAdmin } from './context/AdminContext';
+import { ToastProvider } from './context/ToastContext';
+import { PageRoute } from './types';
 
-const MainAppContent: React.FC = () => {
-  const { user, loading, showAuthModal, authModalMode, closeAuthModal, openAuthModal, isOnboarding, completeOnboarding } = useAuth();
-  const { setOnNavigateTarget } = useNotifications();
+// Layout & Common Components
+import { AppSidebar } from './components/layout/AppSidebar';
+import { AppTopHeader } from './components/layout/AppTopHeader';
+import { MobileBottomNav } from './components/layout/MobileBottomNav';
+import { MobileMenuDrawer } from './components/layout/MobileMenuDrawer';
+import { Footer } from './components/layout/Footer';
+import { AnnouncementBanner } from './components/common/AnnouncementBanner';
+import { OwnerQuickAccessBar } from './components/common/OwnerQuickAccessBar';
+import { FloatingWhatsApp } from './components/common/FloatingWhatsApp';
+import { GlobalSearchModal } from './components/common/GlobalSearchModal';
+import { BrowserPushManager } from './components/notifications/BrowserPushManager';
+import { IncomingMessageNotification } from './components/notifications/IncomingMessageNotification';
+import { SEOHead } from './components/common/SEOHead';
 
-  const [currentTab, setCurrentTab] = useState<string>('feed');
-  const [tabMeta, setTabMeta] = useState<any>({});
-  const [showLanding, setShowLanding] = useState<boolean>(false);
+// Pages
+import { AuthPage } from './pages/AuthPage';
+import { HomePage } from './pages/HomePage';
+import { BlogListingPage } from './pages/BlogListingPage';
+import { ArticleDetailPage } from './pages/ArticleDetailPage';
+import { AdmissionPage } from './pages/AdmissionPage';
+import { ScholarshipsPage } from './pages/ScholarshipsPage';
+import { ServicesPage } from './pages/ServicesPage';
+import { AskGiftedPage } from './pages/AskGiftedPage';
+import { CategoriesPage } from './pages/CategoriesPage';
+import { AboutPage } from './pages/AboutPage';
+import { ContactPage } from './pages/ContactPage';
+import { LegalPages } from './pages/LegalPages';
+import { AdminDashboardPage } from './pages/AdminDashboardPage';
+import { CommunityPage } from './pages/CommunityPage';
+import { MessagesPage } from './pages/MessagesPage';
+import { OrdersPage } from './pages/OrdersPage';
+import { CbtPage } from './pages/CbtPage';
 
-  // Floating Create Post modal
-  const [showCreatePostModal, setShowCreatePostModal] = useState<boolean>(false);
+const AppContent: React.FC = () => {
+  const { hasUserSignedUp, isAdminLoggedIn } = useAdmin();
+  const [currentPage, setCurrentPage] = useState<PageRoute>('home');
+  const [routeParams, setRouteParams] = useState<Record<string, string>>({});
+  const [searchModalOpen, setSearchModalOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  // Direct Message active target
-  const [directMessageRecipient, setDirectMessageRecipient] = useState<User | null>(null);
+  // Authentication condition: User must either be a registered student OR authenticated admin
+  const isAuthenticated = hasUserSignedUp || isAdminLoggedIn;
 
-  // Report modal state
-  const [reportState, setReportState] = useState<{ isOpen: boolean; targetId: string; targetType: 'post' | 'comment' }>({
-    isOpen: false,
-    targetId: '',
-    targetType: 'post',
-  });
+  const handleNavigate = (page: PageRoute, params: Record<string, string> = {}) => {
+    setCurrentPage(page);
+    setRouteParams(params);
+    setMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+  };
 
-  // Wire deep linking navigation from notifications
+  // Keyboard shortcut listener for global search
   useEffect(() => {
-    setOnNavigateTarget((type: string, id: string) => {
-      if (type === 'message') {
-        setCurrentTab('messages');
-      } else if (type === 'post' || type === 'comment' || type === 'reaction') {
-        setCurrentTab('feed');
-      } else if (type === 'friend' || type === 'follow') {
-        setCurrentTab('profile');
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+        e.preventDefault();
+        setSearchModalOpen((prev) => !prev);
       }
-    });
-  }, [setOnNavigateTarget]);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
 
-  // Handle Tab Selection
-  const handleSelectTab = (tab: string, meta?: any) => {
-    setCurrentTab(tab);
-    setTabMeta(meta || {});
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleOpenDirectChat = (targetUser: User) => {
-    setDirectMessageRecipient(targetUser);
-    setCurrentTab('messages');
-  };
-
-  const handleViewProfile = (username: string) => {
-    setCurrentTab('profile');
-    setTabMeta({ username });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleSelectHashtag = (tag: string) => {
-    setCurrentTab('explore');
-    setTabMeta({ query: tag });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleOpenReport = (targetId: string, targetType: 'post' | 'comment') => {
-    setReportState({
-      isOpen: true,
-      targetId,
-      targetType,
-    });
-  };
-
-  if (loading) {
+  // MANDATORY AUTHENTICATION GATE:
+  // If the user has not signed up as a student and is not logged in as admin,
+  // render the AuthPage immediately. ZERO preview, ZERO dashboard, ZERO flash!
+  if (!isAuthenticated) {
     return (
-      <div className="min-h-screen bg-[#070C18] flex items-center justify-center text-white">
-        <div className="flex flex-col items-center gap-3">
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-purple-600 flex items-center justify-center animate-pulse shadow-xl shadow-blue-500/20">
-            <span className="text-xl font-black">G</span>
-          </div>
-          <span className="text-xs text-blue-400 font-semibold tracking-wider">LOADING GIFTED...</span>
-        </div>
+      <div className="min-h-screen bg-slate-950 font-sans text-slate-100">
+        <SEOHead />
+        <AuthPage
+          onSuccess={(role) => {
+            if (role === 'admin') {
+              setCurrentPage('admin');
+            } else {
+              setCurrentPage('home');
+            }
+          }}
+        />
       </div>
     );
   }
 
-  // If user is guest and wants landing page
-  if (!user && showLanding) {
-    return (
-      <>
-        <LandingPage
-          onOpenAuth={(mode) => openAuthModal(mode)}
-          onExploreGuest={() => setShowLanding(false)}
-        />
-        <AuthModal
-          isOpen={showAuthModal}
-          onClose={closeAuthModal}
-          initialMode={authModalMode}
-        />
-      </>
-    );
-  }
-
+  // Once authenticated (Student or Admin), render the full application smoothly
   return (
-    <div className="min-h-screen bg-[#070C18] text-slate-100 flex flex-col selection:bg-blue-600/40">
-      {/* Toast Notification Container */}
-      <NotificationToastContainer />
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-blue-600 selection:text-white font-sans">
+      <SEOHead />
 
-      {/* Top Header */}
-      <Header
-        currentTab={currentTab}
-        onSelectTab={handleSelectTab}
-        onOpenCreatePost={() => setShowCreatePostModal(true)}
-      />
-
-      {/* Main Content Layout Grid */}
-      <div className="flex-1 max-w-7xl w-full mx-auto px-2 sm:px-4 lg:px-6 pt-4 flex justify-center gap-5">
-        {/* Left Desktop Sidebar */}
-        <Sidebar
-          currentTab={currentTab}
-          onSelectTab={handleSelectTab}
-          onOpenCreatePost={() => setShowCreatePostModal(true)}
-        />
-
-        {/* Central View Area */}
-        <main className="flex-1 max-w-3xl min-w-0">
-          {currentTab === 'feed' && (
-            <Feed
-              onSelectHashtag={handleSelectHashtag}
-              onViewProfile={handleViewProfile}
-              onOpenDirectChat={handleOpenDirectChat}
-              onOpenReport={handleOpenReport}
-            />
-          )}
-
-          {currentTab === 'explore' && (
-            <ExploreView
-              initialQuery={tabMeta?.query || ''}
-              onSelectHashtag={handleSelectHashtag}
-              onViewProfile={handleViewProfile}
-              onOpenDirectChat={handleOpenDirectChat}
-            />
-          )}
-
-          {currentTab === 'communities' && (
-            <CommunitiesView
-              onSelectHashtag={handleSelectHashtag}
-              onViewProfile={handleViewProfile}
-              onOpenDirectChat={handleOpenDirectChat}
-            />
-          )}
-
-          {currentTab === 'messages' && (
-            <DirectMessenger
-              initialRecipient={directMessageRecipient}
-              onViewProfile={handleViewProfile}
-              onCloseDirectChat={() => setDirectMessageRecipient(null)}
-            />
-          )}
-
-          {currentTab === 'notifications' && (
-            <NotificationsView
-              onViewProfile={handleViewProfile}
-              onNavigateTarget={(type, id) => {
-                if (type === 'message') setCurrentTab('messages');
-                else setCurrentTab('feed');
-              }}
-            />
-          )}
-
-          {currentTab === 'saved' && (
-            <SavedPostsView
-              onSelectHashtag={handleSelectHashtag}
-              onViewProfile={handleViewProfile}
-            />
-          )}
-
-          {currentTab === 'profile' && (
-            <ProfileView
-              username={tabMeta?.username}
-              onSelectHashtag={handleSelectHashtag}
-              onViewProfile={handleViewProfile}
-              onOpenDirectChat={handleOpenDirectChat}
-            />
-          )}
-
-          {currentTab === 'admin' && <AdminDashboardView />}
-
-          {currentTab === 'settings' && <SettingsView />}
-        </main>
-
-        {/* Right Desktop Sidebar */}
-        <RightSidebar
-          onSelectHashtag={handleSelectHashtag}
-          onOpenChatWithUser={handleOpenDirectChat}
-          onViewProfile={handleViewProfile}
-        />
-      </div>
-
-      {/* Mobile Bottom Navigation Bar */}
-      <MobileNav
-        currentTab={currentTab}
-        onSelectTab={handleSelectTab}
-        onOpenCreatePost={() => setShowCreatePostModal(true)}
-      />
-
-      {/* Auth Modal (Login / Sign Up / Forgot Password) */}
-      <AuthModal
-        isOpen={showAuthModal}
-        onClose={closeAuthModal}
-        initialMode={authModalMode}
-      />
-
-      {/* Onboarding Wizard (Post-registration) */}
-      <OnboardingModal
-        isOpen={isOnboarding}
-        onFinish={completeOnboarding}
-      />
-
-      {/* Floating Create Post Modal */}
-      {showCreatePostModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
-          <div className="w-full max-w-lg bg-[#0F172A] border border-slate-700 rounded-2xl p-4 shadow-2xl relative">
-            <div className="flex items-center justify-between mb-3 pb-2 border-b border-slate-800">
-              <span className="text-xs font-bold text-white uppercase tracking-wider">Create New Post</span>
-              <button
-                onClick={() => setShowCreatePostModal(false)}
-                className="text-slate-400 hover:text-white"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-            <PostComposer
-              onPostCreated={() => {
-                setShowCreatePostModal(false);
-                setCurrentTab('feed');
-              }}
-            />
-          </div>
-        </div>
+      {/* Admin Quick Action Utility Bar (Completely removed/hidden for students) */}
+      {isAdminLoggedIn && (
+        <OwnerQuickAccessBar currentPage={currentPage} onNavigate={handleNavigate} />
       )}
 
-      {/* Report Content Modal */}
-      <ReportModal
-        isOpen={reportState.isOpen}
-        targetId={reportState.targetId}
-        targetType={reportState.targetType}
-        onClose={() => setReportState({ isOpen: false, targetId: '', targetType: 'post' })}
+      {/* Live Breaking News Ticker */}
+      <AnnouncementBanner onNavigate={handleNavigate} />
+
+      {/* Master Application Shell */}
+      <div className="flex-1 flex min-h-0 w-full relative">
+        {/* Desktop Left Sidebar (>= 1024px lg) */}
+        <AppSidebar
+          currentPage={currentPage}
+          onNavigate={handleNavigate}
+          onOpenSearch={() => setSearchModalOpen(true)}
+          onOpenSignup={() => handleNavigate('connect')}
+        />
+
+        {/* Independent Main Content Container */}
+        <div className="flex-1 flex flex-col min-w-0 bg-slate-50">
+          {/* Lightweight Utility Top Header */}
+          <AppTopHeader
+            currentPage={currentPage}
+            onNavigate={handleNavigate}
+            onOpenSearch={() => setSearchModalOpen(true)}
+            onOpenSignup={() => handleNavigate('connect')}
+            onToggleMobileMenu={() => setMobileMenuOpen(true)}
+          />
+
+          {/* Dynamic Page Views with clearance for mobile bottom nav */}
+          <main className="flex-1 pb-20 md:pb-0">
+            {currentPage === 'home' && (
+              <HomePage
+                onNavigate={handleNavigate}
+                onOpenSearch={() => setSearchModalOpen(true)}
+              />
+            )}
+
+            {currentPage === 'blog' && (
+              <BlogListingPage
+                initialCategory={routeParams.category}
+                initialSearchQuery={routeParams.search}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {currentPage === 'article' && (
+              <ArticleDetailPage
+                slug={routeParams.slug || ''}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {currentPage === 'admissions' && (
+              <AdmissionPage onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'scholarships' && (
+              <ScholarshipsPage onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'services' && (
+              <ServicesPage onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'ask-gifted' && (
+              <AskGiftedPage onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'categories' && (
+              <CategoriesPage onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'about' && (
+              <AboutPage onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'contact' && (
+              <ContactPage onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'privacy' && (
+              <LegalPages type="privacy" onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'terms' && (
+              <LegalPages type="terms" onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'disclaimer' && (
+              <LegalPages type="disclaimer" onNavigate={handleNavigate} />
+            )}
+
+            {currentPage === 'admin' && (
+              <AdminDashboardPage onNavigate={handleNavigate} />
+            )}
+
+            {(currentPage === 'community' || currentPage === 'connect') && (
+              <CommunityPage 
+                initialTab={(routeParams.tab as any) || (currentPage === 'connect' ? 'discover' : undefined)}
+                initialStudentId={routeParams.studentId}
+                initialRequestId={routeParams.requestId}
+                onNavigate={handleNavigate} 
+              />
+            )}
+
+            {currentPage === 'messages' && (
+              <MessagesPage 
+                initialRecipientId={routeParams.recipientId || routeParams.senderId || routeParams.peerId || routeParams.conversationId} 
+                onNavigate={handleNavigate} 
+              />
+            )}
+
+            {currentPage === 'orders' && (
+              <OrdersPage 
+                initialReference={routeParams.reference || routeParams.ref} 
+                onNavigate={handleNavigate} 
+              />
+            )}
+
+            {currentPage === 'cbt' && (
+              <CbtPage 
+                initialSubjectId={routeParams.subjectId || routeParams.subject}
+                initialMode={routeParams.mode}
+                onNavigate={handleNavigate} 
+              />
+            )}
+          </main>
+
+          {/* Footer (Inside Independent Main Content Container) */}
+          <Footer onNavigate={handleNavigate} />
+        </div>
+      </div>
+
+      {/* Mobile Fixed Bottom Navigation Bar (< 768px md) */}
+      <MobileBottomNav
+        currentPage={currentPage}
+        onNavigate={handleNavigate}
+        onOpenMenu={() => setMobileMenuOpen(true)}
+      />
+
+      {/* Slide-over Portal Menu Drawer for Mobile & Tablet */}
+      <MobileMenuDrawer
+        isOpen={mobileMenuOpen}
+        onClose={() => setMobileMenuOpen(false)}
+        currentPage={currentPage}
+        onNavigate={handleNavigate}
+        onOpenSignup={() => handleNavigate('connect')}
+      />
+
+      {/* Global Floating Elements & Modals */}
+      <FloatingWhatsApp />
+      <BrowserPushManager />
+      <IncomingMessageNotification onNavigate={handleNavigate} />
+      <GlobalSearchModal
+        isOpen={searchModalOpen}
+        onClose={() => setSearchModalOpen(false)}
+        onNavigate={handleNavigate}
       />
     </div>
   );
 };
 
-export function App() {
+export default function App() {
   return (
-    <AuthProvider>
-      <NotificationProvider>
-        <MainAppContent />
-      </NotificationProvider>
-    </AuthProvider>
+    <ToastProvider>
+      <AdminProvider>
+        <AppContent />
+      </AdminProvider>
+    </ToastProvider>
   );
 }
-
-export default App;
